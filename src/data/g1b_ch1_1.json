@@ -1,6 +1,6 @@
 {
   "title": "國一下 1-1 二元一次式與二元一次方程式",
-  "summary": "<ul><li><strong>二元一次式</strong>：式子裡<strong>恰有兩種文字符號（未知數）</strong>，且每個未知數的最高次數都是 1，沒有等號。例如 $3x + 5y - 7$。</li><li><strong>非二元一次式的判斷</strong>：只有一個未知數（一元）、有三個或以上未知數（三元）、出現平方或更高次方（如 $x^2$）、出現 $\\frac{1}{y}$（相當於 $y^{-1}$）皆不是。</li><li><strong>同類項合併</strong>：$x$ 與 $x$ 合併、$y$ 與 $y$ 合併、常數與常數合併。化簡步驟為：先去括號（分配律）→ 再合併同類項。</li><li><strong>分數型化簡</strong>：先通分（分母最小公倍數），分子部分用括號保留再分配，不能直接消掉分母。</li><li><strong>二元一次方程式</strong>：含兩個未知數、最高次方為 1、有等號的方程式，可整理成 $ax + by = c$（$a, b$ 不同時為 0）。</li><li><strong>方程式的解</strong>：一組有序對 $(x, y)$ 代入後，等號兩邊相等。</li><li><strong>無限多組解</strong>：一個二元一次方程式若無條件限制，會有<strong>無限多組解</strong>（圖形是一條直線，線上有無限多個點）。</li><li><strong>正整數解／非負整數解</strong>：題目要求解為正整數時不含 0；非負整數解可含 0；通常用列表方式討論所有可能。</li><li><strong>列二元一次方程式</strong>：找出兩個未知數、依題意建立含 $x, y$ 的等式（人歸人、錢歸錢；總量歸總量、各部分歸各部分）。</li></ul>",
+  "summary": "<ul><li><strong>二元一次式</strong>：式子裡<strong>恰有兩種文字符號（未知數）</strong>，且每個未知數的最高次數都是 1，沒有等號。例如 $3x + 5y - 7$。</li><li><strong>非二元一次式的判斷</strong>：只有一個未知數（一元）、有三個或以上未知數（三元）、出現平方或更高次方（如 $x^2$）、未知數出現在分母（如 $\\frac{1}{y}$）皆不是。</li><li><strong>同類項合併</strong>：$x$ 與 $x$ 合併、$y$ 與 $y$ 合併、常數與常數合併。化簡步驟為：先去括號（分配律）→ 再合併同類項。</li><li><strong>分數型化簡</strong>：先通分（分母最小公倍數），分子部分用括號保留再分配，不能直接消掉分母。</li><li><strong>二元一次方程式</strong>：含兩個未知數、最高次方為 1、有等號的方程式，可整理成 $ax + by = c$（$a, b$ 不同時為 0）。</li><li><strong>方程式的解</strong>：一組有序對 $(x, y)$ 代入後，等號兩邊相等。</li><li><strong>無限多組解</strong>：一個二元一次方程式若無條件限制，會有<strong>無限多組解</strong>（圖形是一條直線，線上有無限多個點）。</li><li><strong>正整數解／非負整數解</strong>：題目要求解為正整數時不含 0；非負整數解可含 0；通常用列表方式討論所有可能。</li><li><strong>列二元一次方程式</strong>：找出兩個未知數、依題意建立含 $x, y$ 的等式（人歸人、錢歸錢；總量歸總量、各部分歸各部分）。</li></ul>",
   "sections": [
     {
       "type": "true_false",
@@ -66,7 +66,7 @@
           "type": "single_choice",
           "content": "<p>下列哪一個是<strong>二元一次方程式</strong>？</p><p>A. $2x + 3y - 5$</p><p>B. $3x - 2y - 6 = 1$</p><p>C. $x^2 + y = 4$</p><p>D. $x = \\dfrac{1}{y} - 7$</p>",
           "answer": "B",
-          "explanation": "<p>二元一次方程式需要：兩個未知數、最高次方為 1、有等號。<br><strong>A ╳</strong>：沒有等號，是二元一次式。<br><strong>B ○</strong>：可整理成 $3x - 2y = 7$，符合 $ax + by = c$ 的形式，正確。<br><strong>C ╳</strong>：$x^2$ 是二次方。<br><strong>D ╳</strong>：$\\dfrac{1}{y} = y^{-1}$，不是一次方。</p>"
+          "explanation": "<p>二元一次方程式需要：兩個未知數、最高次方為 1、有等號。<br><strong>A ╳</strong>：沒有等號，是二元一次式。<br><strong>B ○</strong>：可整理成 $3x - 2y = 7$，符合 $ax + by = c$ 的形式，正確。<br><strong>C ╳</strong>：$x^2$ 是二次方。<br><strong>D ╳</strong>：未知數 $y$ 出現在分母（$\\dfrac{1}{y}$），不是一次式。</p>"
         },
         {
           "id": "g1b_ch1_1_q8",
@@ -112,7 +112,7 @@
           "id": "g1b_ch1_1_q13",
           "number": 13,
           "type": "single_choice",
-          "content": "<p>已知方程式 $x + 3y = 4$ 滿足關係。若 $2x + 6y + 7$ 的值要由此求出，則答案為何？</p><p>A. $11$</p><p>B. $15$</p><p>C. $8$</p><p>D. $4$</p>",
+          "content": "<p>已知 $x + 3y = 4$，則 $2x + 6y + 7$ 的值為何？</p><p>A. $11$</p><p>B. $15$</p><p>C. $8$</p><p>D. $4$</p>",
           "answer": "B",
           "explanation": "<p>觀察係數關係：$x + 3y = 4$ 兩邊同乘 2，得 $2x + 6y = 8$。<br>所以 $2x + 6y + 7 = 8 + 7 = 15$。<br><strong>關鍵</strong>：求值問題不必算出 $x, y$ 個別的值，只要找出題目要求的式子與已知方程式的「倍數關係」。</p>"
         },
@@ -120,9 +120,9 @@
           "id": "g1b_ch1_1_q14",
           "number": 14,
           "type": "single_choice",
-          "content": "<p>動物園的全票一張 60 元、半票一張 25 元。今天總共賣出 950 張票，總收入是 38000 元。設全票賣出 $x$ 張、半票賣出 $y$ 張，下列何者是<strong>正確</strong>的列式？</p><p>A. $\\begin{cases} x + y = 38000 \\\\ 60x + 25y = 950 \\end{cases}$</p><p>B. $\\begin{cases} x + y = 950 \\\\ 60x + 25y = 38000 \\end{cases}$</p><p>C. $\\begin{cases} 60x + 25y = 950 \\\\ x + y = 38000 \\end{cases}$</p><p>D. $\\begin{cases} 60x - 25y = 950 \\\\ x + y = 38000 \\end{cases}$</p>",
+          "content": "<p>動物園的全票一張 60 元、半票一張 25 元。今天總共賣出 950 張票，總收入是 41250 元。設全票賣出 $x$ 張、半票賣出 $y$ 張，下列何者是<strong>正確</strong>的列式？</p><p>A. $\\begin{cases} x + y = 41250 \\\\ 60x + 25y = 950 \\end{cases}$</p><p>B. $\\begin{cases} x + y = 950 \\\\ 60x + 25y = 41250 \\end{cases}$</p><p>C. $\\begin{cases} 60x + 25y = 950 \\\\ x + y = 41250 \\end{cases}$</p><p>D. $\\begin{cases} 60x - 25y = 950 \\\\ x + y = 41250 \\end{cases}$</p>",
           "answer": "B",
-          "explanation": "<p>口訣：<strong>人歸人、錢歸錢</strong>。<br><strong>人歸人</strong>（張數）：$x + y = 950$。<br><strong>錢歸錢</strong>（金額）：全票收入 $60x$ + 半票收入 $25y$ = 38000，即 $60x + 25y = 38000$。</p>"
+          "explanation": "<p>口訣：<strong>人歸人、錢歸錢</strong>。<br><strong>人歸人</strong>（張數）：$x + y = 950$。<br><strong>錢歸錢</strong>（金額）：全票收入 $60x$ + 半票收入 $25y$ = 41250，即 $60x + 25y = 41250$。</p>"
         }
       ]
     },
@@ -144,7 +144,7 @@
           "type": "multi_choice",
           "content": "<p>下列哪些式子<strong>是二元一次方程式</strong>？（多選）</p><p>A. $5x - 4y + 5 = 4x - y - 10$</p><p>B. $x + y^2 = 9$</p><p>C. $x^2 - y = 0$</p><p>D. $\\dfrac{x}{2} + 3y = 4$</p><p>E. $x = \\dfrac{1}{y} + 6$</p>",
           "answer": "AD",
-          "explanation": "<p>判斷標準：兩個未知數、最高次方為 1、有等號。<br><strong>A ○</strong>：移項整理為 $x - 3y + 15 = 0$ 或 $x - 3y = -15$，符合 $ax + by = c$。<br><strong>B ╳</strong>：$y^2$ 是二次方。<br><strong>C ╳</strong>：$x^2$ 是二次方。<br><strong>D ○</strong>：係數可以是分數，符合二元一次方程式形式。<br><strong>E ╳</strong>：$\\dfrac{1}{y} = y^{-1}$，是 $-1$ 次方，不是一次方。</p>"
+          "explanation": "<p>判斷標準：兩個未知數、最高次方為 1、有等號。<br><strong>A ○</strong>：移項整理為 $x - 3y + 15 = 0$ 或 $x - 3y = -15$，符合 $ax + by = c$。<br><strong>B ╳</strong>：$y^2$ 是二次方。<br><strong>C ╳</strong>：$x^2$ 是二次方。<br><strong>D ○</strong>：係數可以是分數，符合二元一次方程式形式。<br><strong>E ╳</strong>：未知數 $y$ 出現在分母（$\\dfrac{1}{y}$），不是一次式。</p>"
         },
         {
           "id": "g1b_ch1_1_q17",
@@ -168,7 +168,7 @@
           "type": "multi_choice",
           "content": "<p>設 $x, y$ 都是<strong>正整數</strong>，下列哪些有序對 $(x, y)$ 是方程式 $2x + y = 10$ 的解？（多選）</p><p>A. $(1, 8)$</p><p>B. $(2, 6)$</p><p>C. $(3, 4)$</p><p>D. $(4, 2)$</p><p>E. $(5, 0)$</p>",
           "answer": "ABCD",
-          "explanation": "<p>正整數解的要求：$x, y$ 都 $\\geq 1$，且代入會滿足。<br><strong>A ○</strong>：$2 \\times 1 + 8 = 10$ ✓，且 $x, y$ 皆為正整數。<br><strong>B ○</strong>：$2 \\times 2 + 6 = 10$ ✓。<br><strong>C ○</strong>：$2 \\times 3 + 4 = 10$ ✓。<br><strong>D ○</strong>：$2 \\times 4 + 2 = 10$ ✓。<br><strong>E ╳</strong>：$2 \\times 5 + 0 = 10$ 雖滿足等式，但 $y = 0$ <strong>不是正整數</strong>（0 既不是正整數也不是負整數），所以不算正整數解。<br><strong>提醒</strong>：若題目改成「非負整數解」則包含 0，E 也會是解。</p>"
+          "explanation": "<p>正整數解的要求：$x, y$ 都 $\\geq 1$，且代入會滿足。<br><strong>A ○</strong>：$2 \\times 1 + 8 = 10$ ✓，且 $x, y$ 皆為正整數。<br><strong>B ○</strong>：$2 \\times 2 + 6 = 10$ ✓。<br><strong>C ○</strong>：$2 \\times 3 + 4 = 10$ ✓。<br><strong>D ○</strong>：$2 \\times 4 + 2 = 10$ ✓。<br><strong>E ╳</strong>：$2 \\times 5 + 0 = 10$ 雖滿足等式，但 $y = 0$ <strong>不是正整數</strong>（0 既不是正整數也不是負整數），所以不算正整數解。<br><strong>比較</strong>：「非負整數解」包含 0，所以 $(5, 0)$ 是非負整數解，但不是正整數解。</p>"
         }
       ]
     }

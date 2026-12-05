@@ -96,9 +96,9 @@
           "id": "g1a_ch2_2_q11",
           "number": 11,
           "type": "single_choice",
-          "content": "<p>已知兩數的最大公因數為 $23$，最小公倍數為 $195$，其中一數為 $39$，求另一數為何？</p><p>A. $65$</p><p>B. $115$</p><p>C. $195$</p><p>D. $345$</p>",
+          "content": "<p>已知兩數的最大公因數為 $13$，最小公倍數為 $195$，其中一數為 $39$，求另一數為何？</p><p>A. $15$</p><p>B. $65$</p><p>C. $115$</p><p>D. $195$</p>",
           "answer": "B",
-          "explanation": "<p>利用性質：兩數乘積 = GCD × LCM。<br>設另一數為 $y$，則 $39 \\times y = 23 \\times 195$。<br>$y = \\dfrac{23 \\times 195}{39}$。<br>由於 $\\dfrac{195}{39} = 5$，所以 $y = 23 \\times 5 = 115$。</p>"
+          "explanation": "<p>利用性質：兩數乘積 = GCD × LCM。<br>設另一數為 $y$，則 $39 \\times y = 13 \\times 195$。<br>$y = \\dfrac{13 \\times 195}{39}$。<br>由於 $\\dfrac{195}{39} = 5$，所以 $y = 13 \\times 5 = 65$。<br>驗算：$39 = 3 \\times 13$、$65 = 5 \\times 13$，$(39,\\ 65) = 13$、$[39,\\ 65] = 195$ ✓</p>"
         },
         {
           "id": "g1a_ch2_2_q12",
@@ -122,7 +122,7 @@
           "type": "single_choice",
           "content": "<p>長方體火柴盒長 $30$ 公分、寬 $12$ 公分、高 $10$ 公分。若要堆成最小的正方體，需要多少個火柴盒？</p><p>A. $20$ 個</p><p>B. $30$ 個</p><p>C. $60$ 個</p><p>D. $120$ 個</p>",
           "answer": "C",
-          "explanation": "<p>「堆成正方體」是組合概念，正方體邊長要同時為 $30$、$12$、$10$ 的倍數，且最小。<br>$2\\ |\\ 30,\\ 12,\\ 10 \\to 15,\\ 6,\\ 5$<br>$5\\ |\\ 15,\\ 6,\\ 5 \\to 3,\\ 6,\\ 1$（兩兩之間用）<br>$3\\ |\\ 3,\\ 6,\\ 1 \\to 1,\\ 2,\\ 1$<br>$[30,\\ 12,\\ 10] = 2 \\times 5 \\times 3 \\times 1 \\times 2 \\times 1 = 60$ 公分。<br>長方向 $60 \\div 30 = 2$，寬方向 $60 \\div 12 = 5$，高方向 $60 \\div 10 = 6$。<br>總個數 = $2 \\times 5 \\times 6 = 60$ 個。</p>"
+          "explanation": "<p>「堆成正方體」是組合概念，正方體邊長要同時為 $30$、$12$、$10$ 的倍數，且最小。<br>$2\\ |\\ 30,\\ 12,\\ 10 \\to 15,\\ 6,\\ 5$<br>$5\\ |\\ 15,\\ 6,\\ 5 \\to 3,\\ 6,\\ 1$（求公倍數時，只要有兩數能被整除就可以除，不能整除的照抄下來）<br>$3\\ |\\ 3,\\ 6,\\ 1 \\to 1,\\ 2,\\ 1$<br>$[30,\\ 12,\\ 10] = 2 \\times 5 \\times 3 \\times 1 \\times 2 \\times 1 = 60$ 公分。<br>長方向 $60 \\div 30 = 2$，寬方向 $60 \\div 12 = 5$，高方向 $60 \\div 10 = 6$。<br>總個數 = $2 \\times 5 \\times 6 = 60$ 個。</p>"
         }
       ]
     },
@@ -144,7 +144,7 @@
           "type": "multi_choice",
           "content": "<p>已知 $a = 2^4 \\times 3^2 \\times 5$，$b = 2^2 \\times 3^3 \\times 7$，下列敘述哪些<strong>正確</strong>？（多選）</p><p>A. $(a,\\ b) = 2^2 \\times 3^2$</p><p>B. $[a,\\ b] = 2^4 \\times 3^3 \\times 5 \\times 7$</p><p>C. $(a,\\ b) = 36$</p><p>D. $a$ 和 $b$ 互質</p><p>E. $(a,\\ b) \\times [a,\\ b] = a \\times b$</p>",
           "answer": "ABCE",
-          "explanation": "<p><strong>A ○</strong>：求 GCD「大家都有取最小」，$2$ 取 $2^2$、$3$ 取 $3^2$，$5$、$7$ 只有一個有不取，所以 $\\gcd = 2^2 \\times 3^2$。<br><strong>B ○</strong>：求 LCM「大家都有取最大，只有一個也要取」，$2^4 \\times 3^3 \\times 5 \\times 7$ 正確。<br><strong>C ○</strong>：$2^2 \\times 3^2 = 4 \\times 9 = 36$，正確。<br><strong>D ╳</strong>：$(a,\\ b) = 36 \\neq 1$，不互質。<br><strong>E ○</strong>：這是兩數的恆等關係，永遠成立。</p>"
+          "explanation": "<p><strong>A ○</strong>：求 GCD「大家都有取最小」，$2$ 取 $2^2$、$3$ 取 $3^2$，$5$、$7$ 只有一個有不取，所以 $(a,\\ b) = 2^2 \\times 3^2$。<br><strong>B ○</strong>：求 LCM「大家都有取最大，只有一個也要取」，$2^4 \\times 3^3 \\times 5 \\times 7$ 正確。<br><strong>C ○</strong>：$2^2 \\times 3^2 = 4 \\times 9 = 36$，正確。<br><strong>D ╳</strong>：$(a,\\ b) = 36 \\neq 1$，不互質。<br><strong>E ○</strong>：這是兩數的恆等關係，永遠成立。</p>"
         },
         {
           "id": "g1a_ch2_2_q17",
@@ -168,7 +168,7 @@
           "type": "multi_choice",
           "content": "<p>已知兩正整數的最大公因數為 $7$，最小公倍數為 $385$，則下列哪些<strong>可能</strong>是這兩數？（多選）</p><p>A. $7$ 和 $385$</p><p>B. $14$ 和 $192$</p><p>C. $35$ 和 $77$</p><p>D. $49$ 和 $55$</p><p>E. $7$ 和 $55$</p>",
           "answer": "AC",
-          "explanation": "<p>設兩數為 $7a$、$7b$（其中 $a$、$b$ 互質），則 LCM $= 7ab = 385$，所以 $ab = 55$。<br>$55 = 1 \\times 55$ 或 $5 \\times 11$（兩組都互質）。<br><strong>情況 1</strong>：$a = 1$、$b = 55$，兩數為 $7$ 與 $385$。<br><strong>情況 2</strong>：$a = 5$、$b = 11$，兩數為 $35$ 與 $77$。<br><strong>A ○</strong>：$(7,\\ 385) = 7$、$\\text{lcm} = 385$ ✓<br><strong>B ╳</strong>：$14 \\times 192$ 跟 $7 \\times 385$ 不相等，且 $(14,\\ 192) \\neq 7$。<br><strong>C ○</strong>：$(35,\\ 77) = 7$、$\\text{lcm} = 385$ ✓<br><strong>D ╳</strong>：$(49,\\ 55) = 1 \\neq 7$。<br><strong>E ╳</strong>：$7 \\times 55 = 385 \\neq 7 \\times 385$，且 $[7,\\ 55] = 385$ 但 $\\gcd = 1$ 不等於 $7$。</p>"
+          "explanation": "<p>設兩數為 $7a$、$7b$（其中 $a$、$b$ 互質），則 LCM $= 7ab = 385$，所以 $ab = 55$。<br>$55 = 1 \\times 55$ 或 $5 \\times 11$（兩組都互質）。<br><strong>情況 1</strong>：$a = 1$、$b = 55$，兩數為 $7$ 與 $385$。<br><strong>情況 2</strong>：$a = 5$、$b = 11$，兩數為 $35$ 與 $77$。<br><strong>A ○</strong>：$(7,\\ 385) = 7$、$[7,\\ 385] = 385$ ✓<br><strong>B ╳</strong>：$14 \\times 192$ 跟 $7 \\times 385$ 不相等，且 $(14,\\ 192) \\neq 7$。<br><strong>C ○</strong>：$(35,\\ 77) = 7$、$[35,\\ 77] = 385$ ✓<br><strong>D ╳</strong>：$(49,\\ 55) = 1 \\neq 7$。<br><strong>E ╳</strong>：$7 \\times 55 = 385 \\neq 7 \\times 385$，且 $[7,\\ 55] = 385$ 但 $(7,\\ 55) = 1$ 不等於 $7$。</p>"
         }
       ]
     }
