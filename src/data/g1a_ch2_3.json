@@ -26,7 +26,7 @@
           "id": "g1a_ch2_3_q3",
           "number": 3,
           "type": "true_false",
-          "content": "<p>計算異分母分數加減時，要先通分為兩個分母的<strong>最小公倍數</strong>。</p>",
+          "content": "<p>計算異分母分數加減時要先通分，通常取兩個分母的<strong>最小公倍數</strong>作為公分母，計算最簡便。</p>",
           "answer": "○",
           "explanation": "<p>異分母分數無法直接加減，須先通分。通分時取分母的最小公倍數作公分母，計算最簡單；當然取其他公倍數也可以做出答案，但數字會比較大、後面還要再約分。</p>"
         },
@@ -166,9 +166,9 @@
           "id": "g1a_ch2_3_q19",
           "number": 19,
           "type": "multi_choice",
-          "content": "<p>計算 $\\frac{5}{6} - \\left(\\frac{2}{3} - \\frac{1}{4}\\right) + \\frac{1}{12} = ?$ 下列敘述哪些<strong>正確</strong>？（多選）</p><p>A. 去括號時，括號前是減號，括號內每一項都要變號</p><p>B. 去括號後可改寫成 $\\frac{5}{6} - \\frac{2}{3} + \\frac{1}{4} + \\frac{1}{12}$</p><p>C. 通分為 $12$ 後為 $\\frac{10}{12} - \\frac{8}{12} + \\frac{3}{12} + \\frac{1}{12}$</p><p>D. 最後結果為 $\\frac{6}{12}$</p><p>E. 最後結果化為最簡分數為 $\\frac{1}{2}$</p>",
+          "content": "<p>計算 $\\frac{5}{6} - \\left(\\frac{2}{3} - \\frac{1}{4}\\right) + \\frac{1}{12} = ?$ 下列敘述哪些<strong>正確</strong>？（多選）</p><p>A. 去括號時，括號前是減號，括號內每一項都要變號</p><p>B. 去括號後可改寫成 $\\frac{5}{6} - \\frac{2}{3} + \\frac{1}{4} + \\frac{1}{12}$</p><p>C. 通分為 $12$ 後為 $\\frac{10}{12} - \\frac{8}{12} + \\frac{3}{12} + \\frac{1}{12}$</p><p>D. 最後結果為 $\\frac{1}{3}$</p><p>E. 最後結果化為最簡分數為 $\\frac{1}{2}$</p>",
           "answer": "ABCE",
-          "explanation": "<p><strong>A ○</strong>：減號分配進括號，每一項變號，正確。<br><strong>B ○</strong>：$-\\left(\\frac{2}{3}-\\frac{1}{4}\\right) = -\\frac{2}{3}+\\frac{1}{4}$，正確。<br><strong>C ○</strong>：通分為 $12$ 結果如算式。<br><strong>D ╳</strong>：$\\frac{10-8+3+1}{12} = \\frac{6}{12}$ 雖然數值對，但應化為最簡分數 $\\frac{1}{2}$，所以 D 不能算「最後結果」（最後結果要寫最簡）。<br><strong>E ○</strong>：$\\frac{6}{12} = \\frac{1}{2}$，是最簡形式，正確。</p>"
+          "explanation": "<p><strong>A ○</strong>：減號分配進括號，每一項變號，正確。<br><strong>B ○</strong>：$-\\left(\\frac{2}{3}-\\frac{1}{4}\\right) = -\\frac{2}{3}+\\frac{1}{4}$，正確。<br><strong>C ○</strong>：通分為 $12$ 結果如算式。<br><strong>D ╳</strong>：$\\frac{10-8+3+1}{12} = \\frac{6}{12} = \\frac{1}{2}$，不是 $\\frac{1}{3}$。<br><strong>E ○</strong>：$\\frac{6}{12} = \\frac{1}{2}$，是最簡形式，正確。</p>"
         }
       ]
     }
