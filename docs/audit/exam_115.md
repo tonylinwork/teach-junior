@@ -18,3 +18,9 @@ WARN 保留說明：無。
 
 疑似轉錄錯誤／待 Tony 決定：
 - **q21 數據對不上**：由 $\angle DAE = 50° = \angle B$ 得 $\overline{AD} \parallel \overline{BC}$，由 $\angle DEA = \angle EAC$ 得 $\overline{DE} \parallel \overline{AC}$，且 $\overline{AB} = \overline{BC} = 13$，可推出 $\overline{AP} : \overline{AF} = \overline{AE} : 8$。但題目給 $\overline{DE} = 6$，等腰 $\triangle ADE$ 頂角 50° 時 $\overline{AE} = \frac{3}{\sin 25°} \approx 7.10$，比值約 $7.1 : 8$，不是整數比；要得到答案 D（7:8）需要 $\overline{AE} = 7$（例如原卷給的是 $\overline{BE} = 6$）。原解析「（或類似配對）」「透過比例推導可得」也是含糊帶過。未改題目與解析，請對原卷確認數據後再補解析。
+
+## 收尾（2026-12-05，worker E3BD39）
+
+| 題 | 處理 | 理由 |
+|---|---|---|
+| q21 | 改 | 題幹「$\overline{DE} = 6$」改為「$\overline{BE} = 6$」（上方「疑似轉錄錯誤」那條即此題）：原數據要用三角函數、比值非整數比。改後 $\overline{BA} = \overline{BC} = 13$、$\overline{AE} = 7$，延長 $\overline{DE}$ 交 $\overline{BC}$ 於 $G$ 得 $\overline{BG} = 6$、$\overline{FG} = 1$，$\triangle FAC$ 中 $\overline{PG} \parallel \overline{AC}$ 得 $\overline{AP} : \overline{AF} = 7 : 8$，答案 D 不變（向量座標法與相似形各算一次，另以實際座標數值驗證 0.875）。解析重寫（拿掉「或類似配對」「透過比例推導可得」），圖依 $\angle B = 50°$、$BE : EA = 6 : 7$、$BF : FC = 5 : 8$ 按比例重畫，虛線為 $DE$ 延長線 |
