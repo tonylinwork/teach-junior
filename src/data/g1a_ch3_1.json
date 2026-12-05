@@ -1,6 +1,6 @@
 {
   "title": "國一上 3-1 以符號列式與一元一次式化簡",
-  "summary": "<ul><li><strong>代數式</strong>：用文字符號（$x$、$y$、$a$、$b$ 等）代表未知數，並由這些符號與數字組成的式子稱為代數式。</li><li><strong>列式技巧</strong>：「比 $x$ 多 5」寫成 $x+5$、「比 $x$ 少 5」寫成 $x-5$、「$x$ 的 3 倍」寫成 $3x$、「$x$ 的一半」寫成 $\\frac{1}{2}x$。</li><li><strong>乘號省略</strong>：數字乘以文字元號時，數字寫前、文字寫後，乘號可省略（$3 \\times x = 3x$），不可寫成 $x3$。</li><li><strong>分數型寫法</strong>：$\\frac{1}{2}x$ 也可寫成 $\\frac{x}{2}$，文字元號可寫在分子或旁邊，但不可寫在分母（寫在分母代表負一次方，意義不同）。</li><li><strong>一元一次式</strong>：式子中只含一個文字元號（一元）且最高次數為 1（一次），如 $3x-6$、$-7x-4$。</li><li><strong>項與係數</strong>：以 $3x-6$ 為例，$3x$ 是一次項、$3$ 是 $x$ 的係數，$-6$ 是常數項（負號要連同數字一起看）。</li><li><strong>同類項</strong>：所含文字元號相同的項才能合併；含 $x$ 的跟含 $x$ 的合併，常數項跟常數項合併。</li><li><strong>去括號</strong>：利用分配律把括號前的數字（含正負號）乘進括號內每一項；遇到負號乘進去時，括號內每一項都要變號。</li><li><strong>化簡步驟</strong>：先去括號，再合併同類項；分數型則先通分（找最小公倍數），再化簡。</li><li><strong>代入求值</strong>：把指定的值代入代數式中對應的文字元號計算；負數代入要加括號，注意 $-x^2$ 與 $(-x)^2$ 不同。</li></ul>",
+  "summary": "<ul><li><strong>代數式</strong>：用文字符號（$x$、$y$、$a$、$b$ 等）代表未知數，並由這些符號與數字組成的式子稱為代數式。</li><li><strong>列式技巧</strong>：「比 $x$ 多 5」寫成 $x+5$、「比 $x$ 少 5」寫成 $x-5$、「$x$ 的 3 倍」寫成 $3x$、「$x$ 的一半」寫成 $\\frac{1}{2}x$。</li><li><strong>乘號省略</strong>：數字乘以文字符號時，數字寫前、文字寫後，乘號可省略（$3 \\times x = 3x$），不可寫成 $x3$。</li><li><strong>分數型寫法</strong>：$\\frac{1}{2}x$ 也可寫成 $\\frac{x}{2}$，文字符號可寫在分子或旁邊，但不可寫在分母（$\\frac{1}{2x}$ 與 $\\frac{x}{2}$ 意義不同，且已不是一次式）。</li><li><strong>一元一次式</strong>：式子中只含一個文字符號（一元）且最高次數為 1（一次），如 $3x-6$、$-7x-4$。</li><li><strong>項與係數</strong>：以 $3x-6$ 為例，$3x$ 是一次項、$3$ 是 $x$ 的係數，$-6$ 是常數項（負號要連同數字一起看）。</li><li><strong>同類項</strong>：所含文字符號相同的項才能合併；含 $x$ 的跟含 $x$ 的合併，常數項跟常數項合併。</li><li><strong>去括號</strong>：利用分配律把括號前的數字（含正負號）乘進括號內每一項；遇到負號乘進去時，括號內每一項都要變號。</li><li><strong>化簡步驟</strong>：先去括號，再合併同類項；分數型則先通分（找最小公倍數），再化簡。</li><li><strong>代入求值</strong>：把指定的值代入代數式中對應的文字符號計算；負數代入要加括號，注意 $-x^2$ 與 $(-x)^2$ 不同。</li></ul>",
   "sections": [
     {
       "type": "true_false",
@@ -20,7 +20,7 @@
           "type": "true_false",
           "content": "<p>代數式 $3x$ 和 $x3$ 寫法都正確，意思相同。</p>",
           "answer": "╳",
-          "explanation": "<p>數字與文字元號相乘時，習慣上<strong>數字寫前、文字寫後</strong>，要寫成 $3x$，不可寫成 $x3$。雖然兩者數值相同，但 $x3$ 不是規範寫法。</p>"
+          "explanation": "<p>數字與文字符號相乘時，習慣上<strong>數字寫前、文字寫後</strong>，要寫成 $3x$，不可寫成 $x3$。雖然兩者數值相同，但 $x3$ 不是規範寫法。</p>"
         },
         {
           "id": "g1a_ch3_1_q3",
@@ -28,7 +28,7 @@
           "type": "true_false",
           "content": "<p>$\\frac{1}{2}x$ 可以寫成 $\\frac{x}{2}$，這兩個式子相等。</p>",
           "answer": "○",
-          "explanation": "<p>$\\frac{1}{2}x = \\frac{1}{2} \\times x = \\frac{x}{2}$，文字元號可以寫在分子或旁邊，兩種寫法表示同一個值。但<strong>不能</strong>寫成 $\\frac{1}{2x}$（那是把 $x$ 放到分母，意義就不同了）。</p>"
+          "explanation": "<p>$\\frac{1}{2}x = \\frac{1}{2} \\times x = \\frac{x}{2}$，文字符號可以寫在分子或旁邊，兩種寫法表示同一個值。但<strong>不能</strong>寫成 $\\frac{1}{2x}$（那是把 $x$ 放到分母，意義就不同了）。</p>"
         },
         {
           "id": "g1a_ch3_1_q4",
@@ -136,7 +136,7 @@
           "type": "multi_choice",
           "content": "<p>下列哪些式子是<strong>一元一次式</strong>？（多選）</p><p>A. $3x - 6$</p><p>B. $x^2 + 5$</p><p>C. $\\frac{1}{2}a$</p><p>D. $\\frac{3}{x} + 2$</p><p>E. $-7y + 4$</p>",
           "answer": "ACE",
-          "explanation": "<p><strong>A ○</strong>：一個未知數 $x$，最高次為 1，是一元一次式。<br><strong>B ╳</strong>：最高次為 2，是一元二次式。<br><strong>C ○</strong>：$\\frac{1}{2}a = \\frac{a}{2}$，文字元號在分子，最高次為 1，是一元一次式。<br><strong>D ╳</strong>：$\\frac{3}{x} = 3x^{-1}$，$x$ 在分母代表 $-1$ 次方，不是一元一次式。<br><strong>E ○</strong>：一個未知數 $y$，最高次為 1，是一元一次式。</p>"
+          "explanation": "<p><strong>A ○</strong>：一個未知數 $x$，最高次為 1，是一元一次式。<br><strong>B ╳</strong>：最高次為 2，是一元二次式。<br><strong>C ○</strong>：$\\frac{1}{2}a = \\frac{a}{2}$，文字符號在分子，最高次為 1，是一元一次式。<br><strong>D ╳</strong>：$\\frac{3}{x}$ 的文字符號 $x$ 在分母，不是一元一次式。<br><strong>E ○</strong>：一個未知數 $y$，最高次為 1，是一元一次式。</p>"
         },
         {
           "id": "g1a_ch3_1_q16",
@@ -160,7 +160,7 @@
           "type": "multi_choice",
           "content": "<p>化簡 $2(3x - 7) - 4(2x + 2)$，下列哪些步驟或結果<strong>正確</strong>？（多選）</p><p>A. 第一步去括號：$6x - 14 - 8x - 8$</p><p>B. 一次項合併：$6x - 8x = -2x$</p><p>C. 常數項合併：$-14 - 8 = -22$</p><p>D. 化簡結果為 $-2x - 22$</p><p>E. 化簡結果為 $-2x + 6$</p>",
           "answer": "ABCD",
-          "explanation": "<p><strong>A ○</strong>：$2 \\times 3x = 6x$、$2 \\times (-7) = -14$、$-4 \\times 2x = -8x$、$-4 \\times 2 = -8$，正確。<br><strong>B ○</strong>：$6x - 8x = -2x$，正確。<br><strong>C ○</strong>：$-14 - 8 = -22$，正確。<br><strong>D ○</strong>：化簡結果為 $-2x - 22$，正確。<br><strong>E ╳</strong>：算錯了，正確答案不是 $-2x + 6$。</p>"
+          "explanation": "<p><strong>A ○</strong>：$2 \\times 3x = 6x$、$2 \\times (-7) = -14$、$-4 \\times 2x = -8x$、$-4 \\times 2 = -8$，正確。<br><strong>B ○</strong>：$6x - 8x = -2x$，正確。<br><strong>C ○</strong>：$-14 - 8 = -22$，正確。<br><strong>D ○</strong>：化簡結果為 $-2x - 22$，正確。<br><strong>E ╳</strong>：由 A～D 可知化簡結果為 $-2x - 22$，不是 $-2x + 6$。</p>"
         },
         {
           "id": "g1a_ch3_1_q19",
