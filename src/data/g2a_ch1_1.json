@@ -142,9 +142,9 @@
           "id": "g2a_ch1_1_q16",
           "number": 16,
           "type": "multi_choice",
-          "content": "<p>已知 $a + b = 6$、$ab = 5$，下列何者正確？（多選）</p><p>A. $a^2 + b^2 = 26$</p><p>B. $(a-b)^2 = 16$</p><p>C. $a - b = \\pm 4$</p><p>D. $a^2 - b^2 = 24$</p><p>E. $a^3 + b^3$ 可直接由 $a+b$ 與 $ab$ 求出</p>",
+          "content": "<p>已知 $a + b = 6$、$ab = 5$，下列何者正確？（多選）</p><p>A. $a^2 + b^2 = 26$</p><p>B. $(a-b)^2 = 16$</p><p>C. $a - b = \\pm 4$</p><p>D. $a^2 - b^2 = 24$</p><p>E. $(a+b)^2 - (a-b)^2 = 20$</p>",
           "answer": "ABCE",
-          "explanation": "<p><strong>A ○</strong>：$(a+b)^2 - 2ab = 36 - 10 = 26$。</p><p><strong>B ○</strong>：$(a+b)^2 - 4ab = 36 - 20 = 16$。</p><p><strong>C ○</strong>：$a - b = \\pm\\sqrt{16} = \\pm 4$（不可漏負）。</p><p><strong>D ╳</strong>：$a^2 - b^2 = (a+b)(a-b) = 6 \\times (\\pm 4) = \\pm 24$，不只 24。</p><p><strong>E ○</strong>：對稱式皆可由基本對稱式表示。</p>"
+          "explanation": "<p><strong>A ○</strong>：$(a+b)^2 - 2ab = 36 - 10 = 26$。</p><p><strong>B ○</strong>：$(a+b)^2 - 4ab = 36 - 20 = 16$。</p><p><strong>C ○</strong>：$(a-b)^2 = 16$，而 $4^2 = (-4)^2 = 16$，故 $a - b = \\pm 4$（不可漏負）。</p><p><strong>D ╳</strong>：$a^2 - b^2 = (a+b)(a-b) = 6 \\times (\\pm 4) = \\pm 24$，不一定是 24。</p><p><strong>E ○</strong>：$(a+b)^2 - (a-b)^2 = 4ab = 4 \\times 5 = 20$（也可直接 $36 - 16 = 20$）。</p>"
         },
         {
           "id": "g2a_ch1_1_q17",

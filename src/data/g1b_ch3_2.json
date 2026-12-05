@@ -1,6 +1,6 @@
 {
   "title": "國一下 3-2 正比與反比",
-  "summary": "<ul><li><strong>正比定義</strong>：若兩數 $x$、$y$ 的商為定值（$\\frac{y}{x} = k$，$k \\neq 0$），則稱 $x$ 與 $y$ 成正比，記作 $y \\propto x$。</li><li><strong>正比關係式</strong>：$y = kx$（$k$ 為不為零的常數）。已知一組 $(x, y)$ 代入即可求 $k$，再求其他值。</li><li><strong>正比假設技巧</strong>：看誰正比於誰。$y$ 正比於 $x^2$ → 假設 $y = kx^2$；$(y+1)$ 正比於 $(x-3)$ → 假設 $y+1 = k(x-3)$。</li><li><strong>常見正比情形</strong>：①圓的周長與半徑（$C = 2\\pi r$，成正比）②正方形周長與邊長（成正比）③固定速率下，距離與時間（成正比）。</li><li><strong>常見非正比情形</strong>：①身高與體重（不一定）②正方形面積與邊長（面積 $= $ 邊長$^2$，非正比）</li><li><strong>反比定義</strong>：若兩數 $x$、$y$ 的積為定值（$xy = k$，$k \\neq 0$），則稱 $x$ 與 $y$ 成反比。</li><li><strong>反比關係式</strong>：$xy = k$，即 $y = \\dfrac{k}{x}$。已知一組 $(x, y)$ 代入即可求 $k$。</li><li><strong>反比假設技巧</strong>：$(x+1)$ 與 $(y-2)$ 成反比 → 假設 $(x+1)(y-2) = k$。</li><li><strong>常見反比情形</strong>：①固定面積長方形的長與寬（成反比）②一件工程人數與天數（前提每人效率相同，成反比）③固定距離下，速率與時間（成反比）。</li><li><strong>常見非反比情形</strong>：白天時間與黑夜時間（和固定 $= 24$，是和固定而非積固定，不成反比）。</li><li><strong>速率與時間的非線性關係</strong>：距離固定，速率與時間成反比。速率增加 $\\frac{1}{n}$（即增加 $\\frac{1}{n}$），時間變成原來的 $\\frac{n}{n+1}$，減少 $\\frac{1}{n+1}$（不是同比例減少）。</li></ul>",
+  "summary": "<ul><li><strong>正比定義</strong>：若兩數 $x$、$y$ 的商為定值（$\\frac{y}{x} = k$，$k \\neq 0$），則稱 $x$ 與 $y$ 成正比，記作 $y \\propto x$。</li><li><strong>正比關係式</strong>：$y = kx$（$k$ 為不為零的常數）。已知一組 $(x, y)$ 代入即可求 $k$，再求其他值。</li><li><strong>正比假設技巧</strong>：看誰正比於誰。$y$ 正比於 $x^2$ → 假設 $y = kx^2$；$(y+1)$ 正比於 $(x-3)$ → 假設 $y+1 = k(x-3)$。</li><li><strong>常見正比情形</strong>：①圓的周長與半徑（$C = 2\\pi r$，成正比）②正方形周長與邊長（成正比）③固定速率下，距離與時間（成正比）。</li><li><strong>常見非正比情形</strong>：①身高與體重（不一定）②正方形面積與邊長（面積 $= $ 邊長$^2$，非正比）</li><li><strong>反比定義</strong>：若兩數 $x$、$y$ 的積為定值（$xy = k$，$k \\neq 0$），則稱 $x$ 與 $y$ 成反比。</li><li><strong>反比關係式</strong>：$xy = k$，即 $y = \\dfrac{k}{x}$。已知一組 $(x, y)$ 代入即可求 $k$。</li><li><strong>反比假設技巧</strong>：$(x+1)$ 與 $(y-2)$ 成反比 → 假設 $(x+1)(y-2) = k$。</li><li><strong>常見反比情形</strong>：①固定面積長方形的長與寬（成反比）②一件工程人數與天數（前提每人效率相同，成反比）③固定距離下，速率與時間（成反比）。</li><li><strong>常見非反比情形</strong>：白天時間與黑夜時間（和固定 $= 24$，是和固定而非積固定，不成反比）。</li><li><strong>速率與時間的非線性關係</strong>：距離固定，速率與時間成反比。速率增加 $\\frac{1}{n}$（即變成原來的 $\\frac{n+1}{n}$ 倍），時間變成原來的 $\\frac{n}{n+1}$，減少 $\\frac{1}{n+1}$（不是同比例減少）。</li></ul>",
   "sections": [
     {
       "type": "true_false",
@@ -151,8 +151,8 @@
           "number": 17,
           "type": "multi_choice",
           "content": "<p>下表列出 $x$ 與 $y$ 的對應值，下列哪些敘述正確？（多選）</p><p>$$\\begin{array}{c|cccc} x & -1 & -\\frac{4}{3} & -\\frac{5}{3} & -2 \\\\ \\hline y & 3 & 4 & 5 & 6 \\end{array}$$</p><p>A. $x$ 與 $y$ 成正比</p><p>B. 每組 $y \\div x$ 的值均為 $-3$</p><p>C. 關係式為 $y = -3x$</p><p>D. $x$ 與 $y$ 成反比</p><p>E. 當 $x = -3$ 時，$y = 9$</p>",
-          "answer": "BCE",
-          "explanation": "<p><strong>A ╳</strong>：成正比沒錯，但表述方式要配合驗算後才能確定，A 本身不完整；實際上成正比（見 B、C 說明）。</p><p><strong>B ○</strong>：$3 \\div (-1) = -3$；$4 \\div (-\\frac{4}{3}) = 4 \\times (-\\frac{3}{4}) = -3$；$5 \\div (-\\frac{5}{3}) = -3$；$6 \\div (-2) = -3$，商均為 $-3$。</p><p><strong>C ○</strong>：$k = -3$，故 $y = -3x$。</p><p><strong>D ╳</strong>：積各組均不相同（$(-1)(3)=-3$，$(-2)(6)=-12$），不成反比。</p><p><strong>E ○</strong>：代入 $x=-3$：$y = -3 \\times (-3) = 9$，正確。</p>"
+          "answer": "ABCE",
+          "explanation": "<p><strong>A ○</strong>：每組 $y \\div x$ 都等於定值 $-3$（見 B），所以 $x$ 與 $y$ 成正比，正確。</p><p><strong>B ○</strong>：$3 \\div (-1) = -3$；$4 \\div (-\\frac{4}{3}) = 4 \\times (-\\frac{3}{4}) = -3$；$5 \\div (-\\frac{5}{3}) = -3$；$6 \\div (-2) = -3$，商均為 $-3$。</p><p><strong>C ○</strong>：$k = -3$，故 $y = -3x$。</p><p><strong>D ╳</strong>：積各組均不相同（$(-1)(3)=-3$，$(-2)(6)=-12$），不成反比。</p><p><strong>E ○</strong>：代入 $x=-3$：$y = -3 \\times (-3) = 9$，正確。</p>"
         },
         {
           "id": "g1b_ch3_2_q18",

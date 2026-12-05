@@ -120,7 +120,7 @@
           "id": "g1b_ch6_1_q14",
           "number": 14,
           "type": "single_choice",
-          "content": "<p>如圖標示甲、乙、丙三個觀察方向（甲：左下→右上；乙：右下→左上；丙：上→下）。若以甲方向所得的圖為前視圖、丙方向所得的圖為上視圖，則從乙方向觀察所得的圖稱為什麼？</p><div style=\"display:flex;justify-content:center;margin:1em 0;\"><svg viewBox=\"0 0 400 290\" width=\"340\" height=\"247\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"三方向觀察立體積木\"><rect width=\"400\" height=\"290\" fill=\"#fff\"/><g stroke=\"#111\" stroke-width=\"2\" stroke-linejoin=\"round\"><polygon points=\"200,110 250,135 200,160 150,135\" fill=\"#dbeafe\"/><polygon points=\"150,135 200,160 200,215 150,190\" fill=\"#93c5fd\"/><polygon points=\"200,160 250,135 250,190 200,215\" fill=\"#60a5fa\"/></g><defs><marker id=\"arr14\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 Z\" fill=\"#1e3a8a\"/></marker></defs><g stroke=\"#1e3a8a\" stroke-width=\"2.5\" fill=\"none\" marker-end=\"url(#arr14)\"><line x1=\"112\" y1=\"259\" x2=\"163\" y2=\"208\"/><line x1=\"288\" y1=\"259\" x2=\"237\" y2=\"208\"/><line x1=\"200\" y1=\"45\" x2=\"200\" y2=\"95\"/></g><g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#111\"><text x=\"93\" y=\"273\" text-anchor=\"middle\">甲</text><text x=\"307\" y=\"273\" text-anchor=\"middle\">乙</text><text x=\"200\" y=\"35\" text-anchor=\"middle\">丙</text></g></svg></div><p>A. 後視圖</p><p>B. 左視圖</p><p>C. 右視圖</p><p>D. 下視圖</p>",
+          "content": "<p>如圖標示甲、乙、丙三個觀察方向（甲：左下→右上；乙：右下→左上；丙：上→下）。若以甲方向所得的圖為前視圖、丙方向所得的圖為上視圖，則從乙方向觀察所得的圖稱為什麼？</p><div style=\"text-align:center;margin:8px 0;overflow-x:auto;\"><svg viewBox=\"0 0 400 290\" width=\"100%\" style=\"max-width:340px\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"三方向觀察立體積木\"><rect width=\"400\" height=\"290\" fill=\"#fff\"/><g stroke=\"#111\" stroke-width=\"2\" stroke-linejoin=\"round\"><polygon points=\"200,110 250,135 200,160 150,135\" fill=\"#dbeafe\"/><polygon points=\"150,135 200,160 200,215 150,190\" fill=\"#93c5fd\"/><polygon points=\"200,160 250,135 250,190 200,215\" fill=\"#60a5fa\"/></g><defs><marker id=\"arr14\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 Z\" fill=\"#1e3a8a\"/></marker></defs><g stroke=\"#1e3a8a\" stroke-width=\"2.5\" fill=\"none\" marker-end=\"url(#arr14)\"><line x1=\"112\" y1=\"259\" x2=\"163\" y2=\"208\"/><line x1=\"288\" y1=\"259\" x2=\"237\" y2=\"208\"/><line x1=\"200\" y1=\"45\" x2=\"200\" y2=\"95\"/></g><g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#111\"><text x=\"93\" y=\"273\" text-anchor=\"middle\">甲</text><text x=\"307\" y=\"273\" text-anchor=\"middle\">乙</text><text x=\"200\" y=\"35\" text-anchor=\"middle\">丙</text></g></svg></div><p>A. 後視圖</p><p>B. 左視圖</p><p>C. 右視圖</p><p>D. 下視圖</p>",
           "answer": "C",
           "explanation": "<p>甲方向觀察看到的是立體積木的正前方（前視圖）；乙方向與甲方向在水平面上相差 90°，相當於從積木的右側觀察，所得即為右視圖。丙方向由上往下看，所得為上視圖。</p>"
         }
@@ -150,9 +150,9 @@
           "id": "g1b_ch6_1_q17",
           "number": 17,
           "type": "multi_choice",
-          "content": "<p>關於三視圖，下列敘述哪些正確？</p><p>A. 前視圖是由前往後看所得的圖</p><p>B. 上視圖是由上往下看所得的圖</p><p>C. 右視圖是由右往左看所得的圖</p><p>D. 從乙方向看丙方向的左視圖，左右方向與直接看丙的前視圖相同（不需對調）</p><p>E. 畫三視圖時，可以一層一層分析</p>",
+          "content": "<p>關於三視圖，下列敘述哪些正確？</p><p>A. 前視圖是由前往後看所得的圖</p><p>B. 上視圖是由上往下看所得的圖</p><p>C. 右視圖是由右往左看所得的圖</p><p>D. 從物體正後方往前看所得的圖，與前視圖完全相同，左右不會相反</p><p>E. 畫三視圖時，可以一層一層分析</p>",
           "answer": "ABCE",
-          "explanation": "<p>A、B、C 是三視圖的基本定義，均正確。D 錯：從乙看丙的左視圖，因方向相反，左右會對調，不能直接套用丙的前視圖。E 對：老師教的技巧就是一層一層看，不易看錯。</p>"
+          "explanation": "<p>A、B、C 是三視圖的基本定義，均正確。D 錯：從正後方看與從正前方看方向相反，看到的圖形左右會對調，不能直接套用前視圖。E 對：一層一層看，比較不容易看錯。</p>"
         },
         {
           "id": "g1b_ch6_1_q18",
