@@ -56,24 +56,24 @@
           "id": "g3b_ch3_2_q6",
           "number": 6,
           "type": "single_choice",
-          "content": "<p>四角錐有幾個面？</p><p>A. 5</p><p>B. 4</p><p>C. 6</p><p>D. 8</p>",
-          "answer": "A",
+          "content": "<p>四角錐有幾個面？</p><p>A. 4</p><p>B. 5</p><p>C. 6</p><p>D. 8</p>",
+          "answer": "B",
           "explanation": "<p>n+1=4+1=5。</p>"
         },
         {
           "id": "g3b_ch3_2_q7",
           "number": 7,
           "type": "single_choice",
-          "content": "<p>角錐體積公式為？</p><p>A. 底面積×高÷3</p><p>B. 底面積×高</p><p>C. 底面周長×高</p><p>D. 2×底面積+側面積</p>",
-          "answer": "A",
+          "content": "<p>角錐體積公式為？</p><p>A. 底面周長×高</p><p>B. 底面積×高</p><p>C. 底面積×高÷3</p><p>D. 2×底面積+側面積</p>",
+          "answer": "C",
           "explanation": "<p>錐體體積為底面積乘垂直高再除以 3。</p>"
         },
         {
           "id": "g3b_ch3_2_q8",
           "number": 8,
           "type": "single_choice",
-          "content": "<p>正角錐的側面是？</p><p>A. 全等三角形</p><p>B. 全等圓形</p><p>C. 長方形</p><p>D. 平行四邊形</p>",
-          "answer": "A",
+          "content": "<p>正角錐的側面是？</p><p>A. 平行四邊形</p><p>B. 全等圓形</p><p>C. 長方形</p><p>D. 全等三角形</p>",
+          "answer": "D",
           "explanation": "<p>正角錐的底面是正多邊形、頂點在底面中心正上方，所以側面都是全等的（等腰）三角形。</p>"
         },
         {
@@ -88,8 +88,8 @@
           "id": "g3b_ch3_2_q10",
           "number": 10,
           "type": "single_choice",
-          "content": "<p>求側面積常用哪個長度？</p><p>A. 斜高</p><p>B. 垂直高</p><p>C. 直徑</p><p>D. 全距</p>",
-          "answer": "A",
+          "content": "<p>求側面積常用哪個長度？</p><p>A. 直徑</p><p>B. 垂直高</p><p>C. 斜高</p><p>D. 全距</p>",
+          "answer": "C",
           "explanation": "<p>側面是三角形，常用斜高作三角形高。</p>"
         }
       ]
