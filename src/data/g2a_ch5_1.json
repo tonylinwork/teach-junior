@@ -152,7 +152,7 @@
           "type": "multi_choice",
           "content": "<p>關於累積次數與累積相對次數，下列何者正確？（多選）</p><p>A. 以下累積次數最後一組的值 = 總人數</p><p>B. 以下累積相對次數最後一組的值 = 100%</p><p>C. 以上累積次數第一組的值 = 0</p><p>D. 本組累積次數 − 上一組累積次數 = 本組次數</p><p>E. 累積相對次數可能超過 100%</p>",
           "answer": "ABD",
-          "explanation": "<p><strong>A ○</strong>：以下累積到最後就是全體。</p><p><strong>B ○</strong>：同理，最後 = 100%。</p><p><strong>C ╳</strong>：以上累積<strong>第一組 = 總人數</strong>，最後一組才會降到該組本身的次數（不是 0；端點要看定義）。</p><p><strong>D ○</strong>：Z 字型反推公式。</p><p><strong>E ╳</strong>：累積相對次數上限是 100%。</p>"
+          "explanation": "<p><strong>A ○</strong>：以下累積到最後就是全體。</p><p><strong>B ○</strong>：同理，最後 = 100%。</p><p><strong>C ╳</strong>：以上累積<strong>第一組 = 總人數</strong>，往後逐組遞減。</p><p><strong>D ○</strong>：Z 字型反推公式。</p><p><strong>E ╳</strong>：累積相對次數上限是 100%。</p>"
         },
         {
           "id": "g2a_ch5_1_q18",

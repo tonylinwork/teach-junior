@@ -66,7 +66,7 @@
           "type": "single_choice",
           "content": "<p>作線段 PQ 的垂直平分線時，圓規的半徑應設定為？</p><p>A. 恰好等於 PQ 的長度</p><p>B. 小於 PQ 長度的一半</p><p>C. 大於 PQ 長度的一半</p><p>D. 任意長度皆可</p>",
           "answer": "C",
-          "explanation": "<p>半徑必須<strong>大於 PQ 的一半</strong>，兩弧才能相交產生交點。若半徑 ≤ PQ/2，兩弧無法交叉，無法作出垂直平分線。答案（C）。</p>"
+          "explanation": "<p>半徑必須<strong>大於 PQ 的一半</strong>，兩弧才能相交產生交點。若半徑 ≤ PQ/2，兩弧最多只碰到一點，無法得到兩個交點來連線。答案（C）。</p>"
         },
         {
           "id": "g2b_ch3_2_q8",
@@ -90,7 +90,7 @@
           "type": "single_choice",
           "content": "<p>下列哪個角度，<strong>無法</strong>單純用圓規和無刻度直尺作出？</p><p>A. 30°</p><p>B. 45°</p><p>C. 40°</p><p>D. 60°</p>",
           "answer": "C",
-          "explanation": "<p>30° = 平分 60°；45° = 平分 90°；60° = 等邊三角形。<strong>40°</strong> 需三等分 120°，而三等分任意角已被證明無法用尺規完成，所以 40° 不可作出。答案（C）。</p>"
+          "explanation": "<p>30° = 平分 60°；45° = 平分 90°；60° = 等邊三角形。<strong>40°</strong> 已被數學證明無法用尺規作出（作 40° 等於把 120° 三等分，而 120° 正是不能用尺規三等分的角）。答案（C）。</p>"
         },
         {
           "id": "g2b_ch3_2_q11",
@@ -144,7 +144,7 @@
           "type": "multi_choice",
           "content": "<p>下列哪些角度可以用尺規作出？（多選）</p><p>A. 60°</p><p>B. 90°</p><p>C. 30°</p><p>D. 40°</p><p>E. 45°</p>",
           "answer": "ABCE",
-          "explanation": "<p><strong>A ○</strong>：作等邊三角形即得 60°。</p><p><strong>B ○</strong>：作垂直平分線即得 90°。</p><p><strong>C ○</strong>：將 60° 平分得 30°。</p><p><strong>D ╳</strong>：40° = 120°/3，需三等分 120°，尺規無法完成。</p><p><strong>E ○</strong>：將 90° 平分得 45°。</p>"
+          "explanation": "<p><strong>A ○</strong>：作等邊三角形即得 60°。</p><p><strong>B ○</strong>：作垂直平分線即得 90°。</p><p><strong>C ○</strong>：將 60° 平分得 30°。</p><p><strong>D ╳</strong>：40° 已被證明無法用尺規作出（等於要三等分 120°，做不到）。</p><p><strong>E ○</strong>：將 90° 平分得 45°。</p>"
         }
       ]
     }

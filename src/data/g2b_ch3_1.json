@@ -56,7 +56,7 @@
           "id": "g2b_ch3_1_q6",
           "number": 6,
           "type": "single_choice",
-          "content": "<p>三角形三個內角分別為 40°、75°，求第三個內角。</p><p>A. 55°</p><p>B. 60°</p><p>C. 65°</p><p>D. 70°</p>",
+          "content": "<p>三角形其中兩個內角分別為 40°、75°，求第三個內角。</p><p>A. 55°</p><p>B. 60°</p><p>C. 65°</p><p>D. 70°</p>",
           "answer": "C",
           "explanation": "<p>180° − 40° − 75° = <strong>65°</strong>（C）</p>"
         },
