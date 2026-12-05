@@ -56,24 +56,24 @@
           "id": "g3a_ch3_1_q6",
           "number": 6,
           "type": "single_choice",
-          "content": "<p>下列何者可判定三角形全等？</p><p>A. SAS</p><p>B. AAA</p><p>C. SSA</p><p>D. 周長相等</p>",
-          "answer": "A",
+          "content": "<p>下列何者可判定三角形全等？</p><p>A. SSA</p><p>B. AAA</p><p>C. SAS</p><p>D. 周長相等</p>",
+          "answer": "C",
           "explanation": "<p>SAS 是合法全等判別。</p>"
         },
         {
           "id": "g3a_ch3_1_q7",
           "number": 7,
           "type": "single_choice",
-          "content": "<p>要證明兩角相等，常用策略是？</p><p>A. 證明兩三角形全等</p><p>B. 直接猜測</p><p>C. 只看圖形大小</p><p>D. 量角器</p>",
-          "answer": "A",
+          "content": "<p>要證明兩角相等，常用策略是？</p><p>A. 量角器</p><p>B. 直接猜測</p><p>C. 只看圖形大小</p><p>D. 證明兩三角形全等</p>",
+          "answer": "D",
           "explanation": "<p>全等後可推出對應角相等。</p>"
         },
         {
           "id": "g3a_ch3_1_q8",
           "number": 8,
           "type": "single_choice",
-          "content": "<p>證明兩線平行可用？</p><p>A. 同位角相等</p><p>B. 三邊相等</p><p>C. 面積相等</p><p>D. 周長相等</p>",
-          "answer": "A",
+          "content": "<p>證明兩線平行可用？</p><p>A. 三邊相等</p><p>B. 同位角相等</p><p>C. 面積相等</p><p>D. 周長相等</p>",
+          "answer": "B",
           "explanation": "<p>同位角相等可推出平行。</p>"
         },
         {
@@ -88,8 +88,8 @@
           "id": "g3a_ch3_1_q10",
           "number": 10,
           "type": "single_choice",
-          "content": "<p>條件不足時最常考慮？</p><p>A. 作輔助線</p><p>B. 刪掉條件</p><p>C. 改答案</p><p>D. 不證明</p>",
-          "answer": "A",
+          "content": "<p>條件不足時最常考慮？</p><p>A. 刪掉條件</p><p>B. 作輔助線</p><p>C. 改答案</p><p>D. 不證明</p>",
+          "answer": "B",
           "explanation": "<p>輔助線能建立全等、相似或平行關係。</p>"
         }
       ]
