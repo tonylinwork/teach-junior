@@ -1,6 +1,6 @@
 {
   "title": "國一上 3-2 等量公理與解一元一次方程式",
-  "summary": "<ul><li><strong>方程式的定義</strong>：含有等號「$=$」並且等號右邊是定值的式子叫做方程式；式中如果有未知數，就稱為含未知數的方程式。</li><li><strong>一元一次方程式</strong>：只含<strong>一種未知數</strong>、未知數的<strong>最高次方為一次</strong>、且有<strong>等號等於一個定值</strong>，這三個條件同時成立。</li><li><strong>方程式的解（根）</strong>：把某個數代入方程式後，能使等號兩邊相等（等式成立）的未知數值，就是方程式的解。</li><li><strong>驗算方法</strong>：將候選的解代入方程式，分別計算左右兩邊，若兩邊相等則為解，不相等則不是解。</li><li><strong>等量公理</strong>：等號兩邊可以同時加、減、乘、除一個<strong>不為 0</strong> 的數，等式仍然成立（除法時除數不能為 0）。</li><li><strong>移項法則</strong>：把一項從等號的一邊移到另一邊時，<strong>加變減、減變加、乘變除、除變乘</strong>。</li><li><strong>解題口訣</strong>：含未知數 $x$ 的項移到等號的一邊（通常左邊），常數項移到另一邊（通常右邊），最後合併同類項並求出 $x$。</li><li><strong>離 $x$ 越遠的越先處理</strong>：式子中若同時有加減與乘除，<strong>先處理加減</strong>（離 $x$ 較遠）再處理乘除。</li><li><strong>含分數係數的方程式</strong>：等號<strong>兩邊同乘分母的最小公倍數</strong>，把係數化為整數後再計算，分子是多項式時要記得加括號。</li><li><strong>含括號的方程式</strong>：先用分配律去括號，再依移項法則整理；多重括號則依「由內而外、由小而大」的順序處理。</li><li><strong>答案要約到最簡分數</strong>：國中起養成寫分數的習慣，盡量不寫小數，且結果必須化為最簡分數。</li></ul>",
+  "summary": "<ul><li><strong>方程式的定義</strong>：用等號「$=$」連接兩個式子，且含有未知數的等式，叫做方程式。</li><li><strong>一元一次方程式</strong>：只含<strong>一種未知數</strong>、未知數的<strong>最高次方為一次</strong>、且<strong>含有等號</strong>，這三個條件同時成立。</li><li><strong>方程式的解（根）</strong>：把某個數代入方程式後，能使等號兩邊相等（等式成立）的未知數值，就是方程式的解。</li><li><strong>驗算方法</strong>：將候選的解代入方程式，分別計算左右兩邊，若兩邊相等則為解，不相等則不是解。</li><li><strong>等量公理</strong>：等號兩邊可以同時加、減、乘、除一個<strong>不為 0</strong> 的數，等式仍然成立（除法時除數不能為 0）。</li><li><strong>移項法則</strong>：把一項從等號的一邊移到另一邊時，<strong>加變減、減變加、乘變除、除變乘</strong>。</li><li><strong>解題口訣</strong>：含未知數 $x$ 的項移到等號的一邊（通常左邊），常數項移到另一邊（通常右邊），最後合併同類項並求出 $x$。</li><li><strong>離 $x$ 越遠的越先處理</strong>：式子中若同時有加減與乘除，<strong>先處理加減</strong>（離 $x$ 較遠）再處理乘除。</li><li><strong>含分數係數的方程式</strong>：等號<strong>兩邊同乘分母的最小公倍數</strong>，把係數化為整數後再計算，分子是多項式時要記得加括號。</li><li><strong>含括號的方程式</strong>：先用分配律去括號，再依移項法則整理；多重括號則依「由內而外、由小而大」的順序處理。</li><li><strong>答案要約到最簡分數</strong>：國中起養成寫分數的習慣，盡量不寫小數，且結果必須化為最簡分數。</li></ul>",
   "sections": [
     {
       "type": "true_false",
@@ -12,7 +12,7 @@
           "type": "true_false",
           "content": "<p>式子 $x + 4$ 是一個一元一次方程式。</p>",
           "answer": "╳",
-          "explanation": "<p>$x + 4$ 只是一個一元一次<strong>代數式</strong>，沒有等號等於一個定值，所以<strong>不是方程式</strong>。一元一次方程式必須同時滿足：只有一種未知數、最高次為一次、且有等號等於一個定值。</p>"
+          "explanation": "<p>$x + 4$ 只是一個一元一次<strong>代數式</strong>，沒有等號，所以<strong>不是方程式</strong>。一元一次方程式必須同時滿足：只有一種未知數、最高次為一次、且含有等號。</p>"
         },
         {
           "id": "g1a_ch3_2_q2",
@@ -104,7 +104,7 @@
           "id": "g1a_ch3_2_q12",
           "number": 12,
           "type": "single_choice",
-          "content": "<p>解方程式 $2(4x + 2) + (x - 5) = 17$，$x$ 的值為何？</p><p>A. $x = 1$</p><p>B. $x = 2$</p><p>C. $x = -2$</p><p>D. $x = \\dfrac{18}{9}$</p>",
+          "content": "<p>解方程式 $2(4x + 2) + (x - 5) = 17$，$x$ 的值為何？</p><p>A. $x = 1$</p><p>B. $x = 2$</p><p>C. $x = -2$</p><p>D. $x = \\dfrac{22}{9}$</p>",
           "answer": "B",
           "explanation": "<p>先用分配律去括號：$8x + 4 + x - 5 = 17$。<br>合併同類項：$9x - 1 = 17$。<br>移項：$9x = 18$，所以 $x = 2$。</p>"
         },
@@ -134,9 +134,9 @@
           "id": "g1a_ch3_2_q15",
           "number": 15,
           "type": "multi_choice",
-          "content": "<p>下列敘述中，哪些<strong>正確</strong>？（多選）</p><p>A. 一元一次方程式只能有一個未知數</p><p>B. 一元一次方程式中未知數的最高次方為一次</p><p>C. $x + 7$ 是一元一次方程式</p><p>D. $2y = 3y - y$ 是一元一次方程式</p><p>E. 一元一次方程式必須含有等號且等於一個定值</p>",
+          "content": "<p>下列敘述中，哪些<strong>正確</strong>？（多選）</p><p>A. 一元一次方程式只能有一個未知數</p><p>B. 一元一次方程式中未知數的最高次方為一次</p><p>C. $x + 7$ 是一元一次方程式</p><p>D. $2y - 3 = 7$ 是一元一次方程式</p><p>E. 一元一次方程式必須含有等號</p>",
           "answer": "ABDE",
-          "explanation": "<p><strong>A ○</strong>：「一元」就是只有一種未知數。<br><strong>B ○</strong>：「一次」表示最高次方為一次。<br><strong>C ╳</strong>：沒有等號，只是代數式。<br><strong>D ○</strong>：移項後 $2y = 2y$（同類項合併後依然只有一個未知數、最高次為一次、等號兩邊相等），符合一元一次方程式定義（此為逐字稿範例 1 第五題）。<br><strong>E ○</strong>：方程式的核心特徵就是有等號且等於定值。</p>"
+          "explanation": "<p><strong>A ○</strong>：「一元」就是只有一種未知數。<br><strong>B ○</strong>：「一次」表示最高次方為一次。<br><strong>C ╳</strong>：沒有等號，只是代數式。<br><strong>D ○</strong>：只有一個未知數 $y$、最高次為一次、含有等號，是一元一次方程式。<br><strong>E ○</strong>：方程式的核心特徵就是有等號。</p>"
         },
         {
           "id": "g1a_ch3_2_q16",
@@ -152,7 +152,7 @@
           "type": "multi_choice",
           "content": "<p>下列哪些 $x$ 值是方程式 $1 + \\dfrac{x+2}{3} = \\dfrac{1-2x}{5}$ 的解？（多選）</p><p>A. $x = -1$</p><p>B. $x = 0$</p><p>C. $x = 1$</p><p>D. $x = -2$</p><p>E. $x = 2$</p>",
           "answer": "D",
-          "explanation": "<p>逐一代入驗算：<br><strong>A</strong>：左 $= 1 + \\dfrac{1}{3} = \\dfrac{4}{3}$；右 $= \\dfrac{3}{5}$，不相等。<br><strong>B</strong>：左 $= 1 + \\dfrac{2}{3} = \\dfrac{5}{3}$；右 $= \\dfrac{1}{5}$，不相等。<br><strong>C</strong>：左 $= 1 + 1 = 2$；右 $= -\\dfrac{1}{5}$，不相等。<br><strong>D ○</strong>：左 $= 1 + 0 = 1$；右 $= \\dfrac{1-(-4)}{5} = \\dfrac{5}{5} = 1$，相等。<br><strong>E</strong>：左 $= 1 + \\dfrac{4}{3} = \\dfrac{7}{3}$；右 $= \\dfrac{-3}{5}$，不相等。<br>只有 $x = -2$ 是解（逐字稿範例 2）。</p>"
+          "explanation": "<p>逐一代入驗算：<br><strong>A</strong>：左 $= 1 + \\dfrac{1}{3} = \\dfrac{4}{3}$；右 $= \\dfrac{3}{5}$，不相等。<br><strong>B</strong>：左 $= 1 + \\dfrac{2}{3} = \\dfrac{5}{3}$；右 $= \\dfrac{1}{5}$，不相等。<br><strong>C</strong>：左 $= 1 + 1 = 2$；右 $= -\\dfrac{1}{5}$，不相等。<br><strong>D ○</strong>：左 $= 1 + 0 = 1$；右 $= \\dfrac{1-(-4)}{5} = \\dfrac{5}{5} = 1$，相等。<br><strong>E</strong>：左 $= 1 + \\dfrac{4}{3} = \\dfrac{7}{3}$；右 $= \\dfrac{-3}{5}$，不相等。<br>只有 $x = -2$ 是解。</p>"
         },
         {
           "id": "g1a_ch3_2_q18",
