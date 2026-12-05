@@ -56,16 +56,16 @@
           "id": "g3b_ch1_2_q6",
           "number": 6,
           "type": "single_choice",
-          "content": "<p>y=2(x-3)²+5 的頂點為？</p><p>A. (3,5)</p><p>B. (-3,5)</p><p>C. (5,3)</p><p>D. (2,5)</p>",
-          "answer": "A",
+          "content": "<p>y=2(x-3)²+5 的頂點為？</p><p>A. (5,3)</p><p>B. (-3,5)</p><p>C. (3,5)</p><p>D. (2,5)</p>",
+          "answer": "C",
           "explanation": "<p>頂點式頂點為 (h,k)。</p>"
         },
         {
           "id": "g3b_ch1_2_q7",
           "number": 7,
           "type": "single_choice",
-          "content": "<p>y=-(x+4)²+1 的對稱軸是？</p><p>A. x=-4</p><p>B. x=4</p><p>C. y=1</p><p>D. x=1</p>",
-          "answer": "A",
+          "content": "<p>y=-(x+4)²+1 的對稱軸是？</p><p>A. x=4</p><p>B. x=-4</p><p>C. y=1</p><p>D. x=1</p>",
+          "answer": "B",
           "explanation": "<p>x+4=x-(-4)，所以 h=-4。</p>"
         },
         {
@@ -80,16 +80,16 @@
           "id": "g3b_ch1_2_q9",
           "number": 9,
           "type": "single_choice",
-          "content": "<p>一般式求頂點 x 座標可用？</p><p>A. -b/(2a)</p><p>B. b/(2a)</p><p>C. a/b</p><p>D. c/a</p>",
-          "answer": "A",
+          "content": "<p>一般式求頂點 x 座標可用？</p><p>A. c/a</p><p>B. b/(2a)</p><p>C. a/b</p><p>D. -b/(2a)</p>",
+          "answer": "D",
           "explanation": "<p>h=-b/(2a)。</p>"
         },
         {
           "id": "g3b_ch1_2_q10",
           "number": 10,
           "type": "single_choice",
-          "content": "<p>圖形向上平移 7，頂點的哪個座標改變？</p><p>A. y 座標</p><p>B. x 座標</p><p>C. 兩者都不變</p><p>D. a 值</p>",
-          "answer": "A",
+          "content": "<p>圖形向上平移 7，頂點的哪個座標改變？</p><p>A. x 座標</p><p>B. y 座標</p><p>C. 兩者都不變</p><p>D. a 值</p>",
+          "answer": "B",
           "explanation": "<p>上下平移改變 k，也就是頂點 y 座標。</p>"
         }
       ]
