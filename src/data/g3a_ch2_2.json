@@ -56,8 +56,8 @@
           "id": "g3a_ch2_2_q6",
           "number": 6,
           "type": "single_choice",
-          "content": "<p>同弧所對圓周角為 35°，圓心角為？</p><p>A. 70°</p><p>B. 35°</p><p>C. 17.5°</p><p>D. 145°</p>",
-          "answer": "A",
+          "content": "<p>同弧所對圓周角為 35°，圓心角為？</p><p>A. 35°</p><p>B. 70°</p><p>C. 17.5°</p><p>D. 145°</p>",
+          "answer": "B",
           "explanation": "<p>圓心角是同弧圓周角的 2 倍。</p>"
         },
         {
@@ -72,24 +72,24 @@
           "id": "g3a_ch2_2_q8",
           "number": 8,
           "type": "single_choice",
-          "content": "<p>同弧所對的兩個圓周角關係為？</p><p>A. 相等</p><p>B. 互補</p><p>C. 相差 90°</p><p>D. 無關</p>",
-          "answer": "A",
+          "content": "<p>同弧所對的兩個圓周角關係為？</p><p>A. 無關</p><p>B. 互補</p><p>C. 相差 90°</p><p>D. 相等</p>",
+          "answer": "D",
           "explanation": "<p>同弧圓周角相等。</p>"
         },
         {
           "id": "g3a_ch2_2_q9",
           "number": 9,
           "type": "single_choice",
-          "content": "<p>圓心角為 120°，同弧圓周角為？</p><p>A. 60°</p><p>B. 120°</p><p>C. 240°</p><p>D. 30°</p>",
-          "answer": "A",
+          "content": "<p>圓心角為 120°，同弧圓周角為？</p><p>A. 240°</p><p>B. 120°</p><p>C. 60°</p><p>D. 30°</p>",
+          "answer": "C",
           "explanation": "<p>圓周角是同弧圓心角的一半。</p>"
         },
         {
           "id": "g3a_ch2_2_q10",
           "number": 10,
           "type": "single_choice",
-          "content": "<p>解圓角度題時應先找？</p><p>A. 角所對的弧</p><p>B. 最大邊</p><p>C. 最短弦</p><p>D. 半徑長</p>",
-          "answer": "A",
+          "content": "<p>解圓角度題時應先找？</p><p>A. 半徑長</p><p>B. 最大邊</p><p>C. 最短弦</p><p>D. 角所對的弧</p>",
+          "answer": "D",
           "explanation": "<p>圓心角與圓周角都要看所對的弧。</p>"
         }
       ]
