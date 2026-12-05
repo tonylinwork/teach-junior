@@ -152,7 +152,7 @@
           "type": "multi_choice",
           "content": "<p>下列等式何者成立？（多選）</p><p>A. $\\sqrt{(-3)^2} = 3$</p><p>B. $\\sqrt{36} = \\pm 6$</p><p>C. $\\sqrt{0} = 0$</p><p>D. $(\\sqrt{7})^2 = 7$</p><p>E. $\\sqrt{25 - 9} = 5 - 3$</p>",
           "answer": "ACD",
-          "explanation": "<p><strong>A ○</strong>：$\\sqrt{(-3)^2}=|-3|=3$。</p><p><strong>B ╳</strong>：$\\sqrt{36}=6$（只取非負）。</p><p><strong>C ○</strong>：0 的非負平方根為 0。</p><p><strong>D ○</strong>：根號與平方互消。</p><p><strong>E ╳</strong>：$\\sqrt{16}=4$，但 $5-3=2$，平方差 ≠ 差的平方，要先算完再開根號。</p>"
+          "explanation": "<p><strong>A ○</strong>：$\\sqrt{(-3)^2}=|-3|=3$。</p><p><strong>B ╳</strong>：$\\sqrt{36}=6$（只取非負）。</p><p><strong>C ○</strong>：0 的非負平方根為 0。</p><p><strong>D ○</strong>：根號與平方互消。</p><p><strong>E ╳</strong>：$\\sqrt{16}=4$，但 $5-3=2$。$\\sqrt{25-9} \\neq \\sqrt{25}-\\sqrt{9}$，根號內要先算完再開根號。</p>"
         },
         {
           "id": "g2a_ch2_1_q18",
