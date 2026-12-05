@@ -114,7 +114,7 @@
           "type": "single_choice",
           "content": "<p>比較 $\\sqrt{11}+\\sqrt{9}$ 與 $\\sqrt{12}+\\sqrt{8}$ 的大小。</p><p>A. $\\sqrt{11}+\\sqrt{9} > \\sqrt{12}+\\sqrt{8}$</p><p>B. $\\sqrt{11}+\\sqrt{9} < \\sqrt{12}+\\sqrt{8}$</p><p>C. $\\sqrt{11}+\\sqrt{9} = \\sqrt{12}+\\sqrt{8}$</p><p>D. 無法比較</p>",
           "answer": "A",
-          "explanation": "<p>兩邊和都 = 20，用平方比。平方後格式 $a+b+2\\sqrt{ab}$，$a+b$ 同，只比 $\\sqrt{ab}$：$\\sqrt{99}$ vs $\\sqrt{96}$，$99>96$。故左 > 右。（A）</p>"
+          "explanation": "<p>兩邊根號內的數相加都是 20（$11+9=12+8$），用平方比。平方後格式 $a+b+2\\sqrt{ab}$，$a+b$ 同，只比 $\\sqrt{ab}$：$\\sqrt{99}$ vs $\\sqrt{96}$，$99>96$。故左 > 右。（A）</p>"
         },
         {
           "id": "g2a_ch2_2_q14",
