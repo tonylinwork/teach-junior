@@ -56,24 +56,24 @@
           "id": "g3a_ch3_2_q6",
           "number": 6,
           "type": "single_choice",
-          "content": "<p>三邊中垂線交點是？</p><p>A. 外心</p><p>B. 內心</p><p>C. 重心</p><p>D. 垂心</p>",
-          "answer": "A",
+          "content": "<p>三邊中垂線交點是？</p><p>A. 垂心</p><p>B. 內心</p><p>C. 重心</p><p>D. 外心</p>",
+          "answer": "D",
           "explanation": "<p>外心由三邊中垂線決定。</p>"
         },
         {
           "id": "g3a_ch3_2_q7",
           "number": 7,
           "type": "single_choice",
-          "content": "<p>三條角平分線交點是？</p><p>A. 內心</p><p>B. 外心</p><p>C. 重心</p><p>D. 旁心</p>",
-          "answer": "A",
+          "content": "<p>三條角平分線交點是？</p><p>A. 外心</p><p>B. 內心</p><p>C. 重心</p><p>D. 旁心</p>",
+          "answer": "B",
           "explanation": "<p>內心由三角平分線決定。</p>"
         },
         {
           "id": "g3a_ch3_2_q8",
           "number": 8,
           "type": "single_choice",
-          "content": "<p>三條中線交點是？</p><p>A. 重心</p><p>B. 內心</p><p>C. 外心</p><p>D. 圓心</p>",
-          "answer": "A",
+          "content": "<p>三條中線交點是？</p><p>A. 外心</p><p>B. 內心</p><p>C. 重心</p><p>D. 圓心</p>",
+          "answer": "C",
           "explanation": "<p>重心是三中線交點。</p>"
         },
         {
@@ -88,8 +88,8 @@
           "id": "g3a_ch3_2_q10",
           "number": 10,
           "type": "single_choice",
-          "content": "<p>直角三角形外接圓半徑等於？</p><p>A. 斜邊的一半</p><p>B. 一股的一半</p><p>C. 面積的一半</p><p>D. 周長的一半</p>",
-          "answer": "A",
+          "content": "<p>直角三角形外接圓半徑等於？</p><p>A. 周長的一半</p><p>B. 一股的一半</p><p>C. 面積的一半</p><p>D. 斜邊的一半</p>",
+          "answer": "D",
           "explanation": "<p>外心在斜邊中點，所以半徑是斜邊的一半。</p>"
         }
       ]

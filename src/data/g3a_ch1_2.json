@@ -56,16 +56,16 @@
           "id": "g3a_ch1_2_q6",
           "number": 6,
           "type": "single_choice",
-          "content": "<p>若 DE ∥ BC，AD:DB = 2:3，則 AD:AB = ？</p><p>A. 2:5</p><p>B. 2:3</p><p>C. 3:5</p><p>D. 5:2</p>",
-          "answer": "A",
+          "content": "<p>若 DE ∥ BC，AD:DB = 2:3，則 AD:AB = ？</p><p>A. 2:3</p><p>B. 2:5</p><p>C. 3:5</p><p>D. 5:2</p>",
+          "answer": "B",
           "explanation": "<p>AB=AD+DB，所以 AD:AB=2:(2+3)=2:5。</p>"
         },
         {
           "id": "g3a_ch1_2_q7",
           "number": 7,
           "type": "single_choice",
-          "content": "<p>角平分線定理中，BD:DC 對應哪一組邊？</p><p>A. AB:AC</p><p>B. AD:BC</p><p>C. AB:BD</p><p>D. AC:DC</p>",
-          "answer": "A",
+          "content": "<p>角平分線定理中，BD:DC 對應哪一組邊？</p><p>A. AC:DC</p><p>B. AD:BC</p><p>C. AB:BD</p><p>D. AB:AC</p>",
+          "answer": "D",
           "explanation": "<p>角平分線把對邊分成鄰邊的比例。</p>"
         },
         {
@@ -80,16 +80,16 @@
           "id": "g3a_ch1_2_q9",
           "number": 9,
           "type": "single_choice",
-          "content": "<p>若 AD:AB = 3:8 且 AB=24，則 AD=？</p><p>A. 9</p><p>B. 8</p><p>C. 12</p><p>D. 15</p>",
-          "answer": "A",
+          "content": "<p>若 AD:AB = 3:8 且 AB=24，則 AD=？</p><p>A. 12</p><p>B. 8</p><p>C. 9</p><p>D. 15</p>",
+          "answer": "C",
           "explanation": "<p>AD=24×3/8=9。</p>"
         },
         {
           "id": "g3a_ch1_2_q10",
           "number": 10,
           "type": "single_choice",
-          "content": "<p>看到 DE ∥ BC，最常推出哪兩個三角形相似？</p><p>A. △ADE 與 △ABC</p><p>B. △ADB 與 △AEC</p><p>C. △DBC 與 △ABC</p><p>D. △ADE 與 △DBC</p>",
-          "answer": "A",
+          "content": "<p>看到 DE ∥ BC，最常推出哪兩個三角形相似？</p><p>A. △ADB 與 △AEC</p><p>B. △ADE 與 △ABC</p><p>C. △DBC 與 △ABC</p><p>D. △ADE 與 △DBC</p>",
+          "answer": "B",
           "explanation": "<p>平行線造成同位角相等，所以 △ADE ∼ △ABC。</p>"
         }
       ]

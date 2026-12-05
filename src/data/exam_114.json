@@ -12,7 +12,7 @@
           "type": "single_choice",
           "content": "<p>算式 $7^{10} \\times 7^2 \\div 7^4$ 之值可用下列何者表示？</p><p>A. $7^3$</p><p>B. $7^5$</p><p>C. $7^8$</p><p>D. $7^{16}$</p>",
           "answer": "C",
-          "explanation": ""
+          "explanation": "<p>$7^{10} \\times 7^2 \\div 7^4 = 7^{10+2-4} = 7^8$。答案（C）。</p>"
         },
         {
           "id": "exam_114_q2",
@@ -20,7 +20,7 @@
           "type": "single_choice",
           "content": "<p>計算 $(5x^2 - 2x) - (4 - 3x)$ 的結果，與下列何者相同？</p><p>A. $5x^2 - 3x$</p><p>B. $5x^2 + x - 4$</p><p>C. $5x^2 - 5x + 4$</p><p>D. $5x^2 - 5x - 4$</p>",
           "answer": "B",
-          "explanation": ""
+          "explanation": "<p>$(5x^2 - 2x) - (4 - 3x) = 5x^2 - 2x - 4 + 3x = 5x^2 + x - 4$。答案（B）。</p>"
         },
         {
           "id": "exam_114_q3",
@@ -36,7 +36,7 @@
           "type": "single_choice",
           "content": "<p>若二元一次聯立方程式 $\\begin{cases} 37x + 2y = 81 \\\\ 23x - 2y = 39 \\end{cases}$ 的解為 $\\begin{cases} x = a \\\\ y = b \\end{cases}$，則 $a + 2b$ 之值為何？</p><p>A. $33$</p><p>B. $9$</p><p>C. $-3$</p><p>D. $-27$</p>",
           "answer": "B",
-          "explanation": ""
+          "explanation": "<p>兩式相加：$60x = 120$，$x = 2$；代回第一式 $74 + 2y = 81$，$2y = 7$。<br>所以 $a + 2b = 2 + 7 = 9$。答案（B）。</p>"
         },
         {
           "id": "exam_114_q5",
@@ -50,9 +50,9 @@
           "id": "exam_114_q6",
           "number": 6,
           "type": "single_choice",
-          "content": "<p>圖（三）為一坐標平面，若從平面上的點 $(-1, 2)$ 出發，向下移動再向右移動，則可能移動到下列哪一點？</p><div style=\"display:flex;justify-content:center;margin:1em 0;\"><div style=\"padding:1em 2em;border:2px dashed #94a3b8;border-radius:0.75em;background:#f8fafc;color:#64748b;font-size:0.9em;\">［附圖（三）：坐標平面，標示起點 $(-1, 2)$——圖示待補］</div></div><p>A. $(4, 1)$</p><p>B. $(4, 3)$</p><p>C. $(-4, 1)$</p><p>D. $(-4, 3)$</p>",
+          "content": "<p>圖（三）為一坐標平面，若從平面上的點 $(-1, 2)$ 出發，向下移動再向右移動，則可能移動到下列哪一點？</p><div style=\"display:flex;justify-content:center;margin:1em 0;\"><svg viewBox=\"0 0 320 220\" width=\"100%\" style=\"max-width:320px\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"坐標平面，標示點 (−1, 2)\" font-family=\"sans-serif\" font-size=\"14\"><line x1=\"30\" y1=\"56\" x2=\"30\" y2=\"206\" stroke=\"#e5e7eb\"/><line x1=\"56\" y1=\"56\" x2=\"56\" y2=\"206\" stroke=\"#e5e7eb\"/><line x1=\"82\" y1=\"56\" x2=\"82\" y2=\"206\" stroke=\"#e5e7eb\"/><line x1=\"108\" y1=\"56\" x2=\"108\" y2=\"206\" stroke=\"#e5e7eb\"/><line x1=\"134\" y1=\"56\" x2=\"134\" y2=\"206\" stroke=\"#e5e7eb\"/><line x1=\"160\" y1=\"56\" x2=\"160\" y2=\"206\" stroke=\"#e5e7eb\"/><line x1=\"186\" y1=\"56\" x2=\"186\" y2=\"206\" stroke=\"#e5e7eb\"/><line x1=\"212\" y1=\"56\" x2=\"212\" y2=\"206\" stroke=\"#e5e7eb\"/><line x1=\"238\" y1=\"56\" x2=\"238\" y2=\"206\" stroke=\"#e5e7eb\"/><line x1=\"264\" y1=\"56\" x2=\"264\" y2=\"206\" stroke=\"#e5e7eb\"/><line x1=\"290\" y1=\"56\" x2=\"290\" y2=\"206\" stroke=\"#e5e7eb\"/><line x1=\"20\" y1=\"196\" x2=\"300\" y2=\"196\" stroke=\"#e5e7eb\"/><line x1=\"20\" y1=\"170\" x2=\"300\" y2=\"170\" stroke=\"#e5e7eb\"/><line x1=\"20\" y1=\"144\" x2=\"300\" y2=\"144\" stroke=\"#e5e7eb\"/><line x1=\"20\" y1=\"118\" x2=\"300\" y2=\"118\" stroke=\"#e5e7eb\"/><line x1=\"20\" y1=\"92\" x2=\"300\" y2=\"92\" stroke=\"#e5e7eb\"/><line x1=\"20\" y1=\"66\" x2=\"300\" y2=\"66\" stroke=\"#e5e7eb\"/><line x1=\"16\" y1=\"170\" x2=\"306\" y2=\"170\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"160\" y1=\"210\" x2=\"160\" y2=\"50\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"312,170 304,166 304,174\" fill=\"#333\"/><polygon points=\"160,44 156,52 164,52\" fill=\"#333\"/><text x=\"51\" y=\"185\" font-size=\"12\" fill=\"#555\">−4</text><text x=\"103\" y=\"185\" font-size=\"12\" fill=\"#555\">−2</text><text x=\"207\" y=\"185\" font-size=\"12\" fill=\"#555\">2</text><text x=\"259\" y=\"185\" font-size=\"12\" fill=\"#555\">4</text><text x=\"146\" y=\"122\" font-size=\"12\" fill=\"#555\">2</text><text x=\"146\" y=\"70\" font-size=\"12\" fill=\"#555\">4</text><text x=\"146\" y=\"185\" font-style=\"italic\" fill=\"#333\">O</text><text x=\"304\" y=\"188\" font-style=\"italic\" fill=\"#333\">x</text><text x=\"168\" y=\"54\" font-style=\"italic\" fill=\"#333\">y</text><circle cx=\"134\" cy=\"118\" r=\"4\" fill=\"#b91c1c\"/><text x=\"82\" y=\"110\" fill=\"#333\">(−1, 2)</text></svg></div><p>A. $(4, 1)$</p><p>B. $(4, 3)$</p><p>C. $(-4, 1)$</p><p>D. $(-4, 3)$</p>",
           "answer": "A",
-          "explanation": ""
+          "explanation": "<p>向下移動 $y$ 坐標變小（小於 $2$），向右移動 $x$ 坐標變大（大於 $-1$），只有 $(4, 1)$ 符合。答案（A）。</p>"
         },
         {
           "id": "exam_114_q7",
@@ -68,7 +68,7 @@
           "type": "single_choice",
           "content": "<p>計算 $(2\\sqrt{3} + \\sqrt{6}) \\times \\sqrt{2}$ 的結果，與下列何者相同？</p><p>A. $4\\sqrt{3}$</p><p>B. $6\\sqrt{3}$</p><p>C. $2\\sqrt{3} + 2\\sqrt{6}$</p><p>D. $4\\sqrt{3} + 2\\sqrt{6}$</p>",
           "answer": "C",
-          "explanation": ""
+          "explanation": "<p>$(2\\sqrt{3} + \\sqrt{6}) \\times \\sqrt{2} = 2\\sqrt{6} + \\sqrt{12} = 2\\sqrt{6} + 2\\sqrt{3}$。答案（C）。</p>"
         },
         {
           "id": "exam_114_q9",
@@ -76,7 +76,7 @@
           "type": "single_choice",
           "content": "<p>某園區想將 $20$ 個無障礙停車位設置在出入口附近，為了符合規定，規劃每個停車位的長度為 $600$ 公分，寬度為 $200$ 公分，並且停車位旁需設置寬度為 $150$ 公分的下車區，相鄰的停車位可以共用下車區。若以圖（五）的方式讓這些停車位相鄰，且兩個相鄰的停車位之間皆有下車區，則圖中的停車位及下車區的總寬度是多少公分？</p><div style=\"display:flex;justify-content:center;margin:1em 0;\"><div style=\"padding:1em 2em;border:2px dashed #94a3b8;border-radius:0.75em;background:#f8fafc;color:#64748b;font-size:0.9em;\">［附圖（五）：相鄰停車位與下車區配置示意——圖示待補］</div></div><p>A. $6850$</p><p>B. $7000$</p><p>C. $7150$</p><p>D. $7200$</p>",
           "answer": "A",
-          "explanation": ""
+          "explanation": "<p>$20$ 個停車位寬 $200 \\times 20 = 4000$ 公分；兩兩相鄰的停車位之間各有一個共用的下車區，共 $19$ 個，寬 $150 \\times 19 = 2850$ 公分。<br>總寬度 $= 4000 + 2850 = 6850$ 公分。答案（A）。</p>"
         },
         {
           "id": "exam_114_q10",
@@ -84,7 +84,7 @@
           "type": "single_choice",
           "content": "<p>利用乘法公式判斷，下列算式之值，何者與其他不相同？</p><p>A. $(106^2 - 4^2) \\times (108^2 - 2^2)$</p><p>B. $(107^2 - 3^2) \\times (107^2 - 1^2)$</p><p>C. $(108^2 - 2^2) \\times (106^2 - 2^2)$</p><p>D. $(109^2 - 1^2) \\times (105^2 - 1^2)$</p>",
           "answer": "A",
-          "explanation": ""
+          "explanation": "<p>用平方差公式 $a^2 - b^2 = (a+b)(a-b)$：<br>A：$102 \\times 110 \\times 106 \\times 110$<br>B：$104 \\times 110 \\times 106 \\times 108$<br>C：$110 \\times 106 \\times 108 \\times 104$<br>D：$110 \\times 108 \\times 106 \\times 104$<br>B、C、D 都是 $104 \\times 106 \\times 108 \\times 110$，只有 A 不同。答案（A）。</p>"
         },
         {
           "id": "exam_114_q11",
@@ -108,7 +108,7 @@
           "type": "single_choice",
           "content": "<p>已知甲方程式為 $(x - 4)^2 = 9$，乙方程式為 $(x + 9)^2 = -4$。關於甲、乙兩方程式的解的情形，下列敘述何者正確？</p><p>A. 甲有兩個相異的解，乙無解</p><p>B. 甲有兩個相異的解，乙有兩個相異的解</p><p>C. 甲有兩個相同的解，乙無解</p><p>D. 甲有兩個相同的解，乙有兩個相異的解</p>",
           "answer": "A",
-          "explanation": ""
+          "explanation": "<p>甲：$x - 4 = \\pm 3$，$x = 7$ 或 $1$，有兩個相異的解。<br>乙：任何數的平方都不會是負數，$(x+9)^2 = -4$ 無解。答案（A）。</p>"
         },
         {
           "id": "exam_114_q14",
@@ -122,7 +122,7 @@
           "id": "exam_114_q15",
           "number": 15,
           "type": "single_choice",
-          "content": "<p>如圖（九），數線上由左至右有 $A(a)$、$B(b)$、$C(c)$、$D(d)$、$E(e)$ 五點，且 $\\overline{AB} = \\overline{BC} = \\overline{CD} = \\overline{DE}$。若原點在 $\\overline{AE}$ 上，且 $a + b = e$，則下列關於原點位置的敘述，何者正確？</p><div style=\"display:flex;justify-content:center;margin:1em 0;\"><div style=\"padding:1em 2em;border:2px dashed #94a3b8;border-radius:0.75em;background:#f8fafc;color:#64748b;font-size:0.9em;\">［附圖（九）：數線上由左至右標示 $A$、$B$、$C$、$D$、$E$ 五點——圖示待補］</div></div><p>A. 在 $\\overline{BC}$ 上且較接近 $B$ 點</p><p>B. 在 $\\overline{BC}$ 上且較接近 $C$ 點</p><p>C. 在 $\\overline{CD}$ 上且較接近 $C$ 點</p><p>D. 在 $\\overline{CD}$ 上且較接近 $D$ 點</p>",
+          "content": "<p>如圖（九），數線上由左至右有 $A(a)$、$B(b)$、$C(c)$、$D(d)$、$E(e)$ 五點，且 $\\overline{AB} = \\overline{BC} = \\overline{CD} = \\overline{DE}$。若原點在 $\\overline{AE}$ 上，且 $a + b = e$，則下列關於原點位置的敘述，何者正確？</p><div style=\"display:flex;justify-content:center;margin:1em 0;\"><svg viewBox=\"0 0 320 70\" width=\"100%\" style=\"max-width:320px\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"數線上等距的 A、B、C、D、E 五點\" font-family=\"sans-serif\" font-size=\"14\"><line x1=\"20\" y1=\"35\" x2=\"300\" y2=\"35\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"308,35 298,30 298,40\" fill=\"#333\"/><line x1=\"60\" y1=\"29\" x2=\"60\" y2=\"41\" stroke=\"#1f3d7a\" stroke-width=\"2\"/><text x=\"55\" y=\"22\" font-style=\"italic\" fill=\"#333\">A</text><text x=\"56\" y=\"58\" font-style=\"italic\" fill=\"#333\">a</text><line x1=\"110\" y1=\"29\" x2=\"110\" y2=\"41\" stroke=\"#1f3d7a\" stroke-width=\"2\"/><text x=\"105\" y=\"22\" font-style=\"italic\" fill=\"#333\">B</text><text x=\"106\" y=\"58\" font-style=\"italic\" fill=\"#333\">b</text><line x1=\"160\" y1=\"29\" x2=\"160\" y2=\"41\" stroke=\"#1f3d7a\" stroke-width=\"2\"/><text x=\"155\" y=\"22\" font-style=\"italic\" fill=\"#333\">C</text><text x=\"156\" y=\"58\" font-style=\"italic\" fill=\"#333\">c</text><line x1=\"210\" y1=\"29\" x2=\"210\" y2=\"41\" stroke=\"#1f3d7a\" stroke-width=\"2\"/><text x=\"205\" y=\"22\" font-style=\"italic\" fill=\"#333\">D</text><text x=\"206\" y=\"58\" font-style=\"italic\" fill=\"#333\">d</text><line x1=\"260\" y1=\"29\" x2=\"260\" y2=\"41\" stroke=\"#1f3d7a\" stroke-width=\"2\"/><text x=\"255\" y=\"22\" font-style=\"italic\" fill=\"#333\">E</text><text x=\"256\" y=\"58\" font-style=\"italic\" fill=\"#333\">e</text></svg></div><p>A. 在 $\\overline{BC}$ 上且較接近 $B$ 點</p><p>B. 在 $\\overline{BC}$ 上且較接近 $C$ 點</p><p>C. 在 $\\overline{CD}$ 上且較接近 $C$ 點</p><p>D. 在 $\\overline{CD}$ 上且較接近 $D$ 點</p>",
           "answer": "B",
           "explanation": ""
         },
@@ -130,9 +130,9 @@
           "id": "exam_114_q16",
           "number": 16,
           "type": "single_choice",
-          "content": "<p>如圖（十），$\\triangle ABC$ 中，$D$ 點為 $\\overline{AB}$ 的中點，$E$ 點在 $\\overline{AB}$ 上，$F$ 點在 $\\overline{AC}$ 上，且 $\\overline{EF} \\parallel \\overline{BC}$。若 $\\overline{AF} = 7$，$\\overline{FC} = 3$，則下列敘述何者正確？</p><div style=\"display:flex;justify-content:center;margin:1em 0;\"><div style=\"padding:1em 2em;border:2px dashed #94a3b8;border-radius:0.75em;background:#f8fafc;color:#64748b;font-size:0.9em;\">［附圖（十）：$\\triangle ABC$ 內 $D$、$E$ 在 $\\overline{AB}$，$F$ 在 $\\overline{AC}$，$\\overline{EF} \\parallel \\overline{BC}$——圖示待補］</div></div><p>A. $\\overline{DE} > \\overline{EB}$，$\\overline{DF}$ 與 $\\overline{EC}$ 平行</p><p>B. $\\overline{DE} > \\overline{EB}$，$\\overline{DF}$ 與 $\\overline{EC}$ 不平行</p><p>C. $\\overline{DE} < \\overline{EB}$，$\\overline{DF}$ 與 $\\overline{EC}$ 平行</p><p>D. $\\overline{DE} < \\overline{EB}$，$\\overline{DF}$ 與 $\\overline{EC}$ 不平行</p>",
+          "content": "<p>如圖（十），$\\triangle ABC$ 中，$D$ 點為 $\\overline{AB}$ 的中點，$E$ 點在 $\\overline{AB}$ 上，$F$ 點在 $\\overline{AC}$ 上，且 $\\overline{EF} \\parallel \\overline{BC}$。若 $\\overline{AF} = 7$，$\\overline{FC} = 3$，則下列敘述何者正確？</p><div style=\"display:flex;justify-content:center;margin:1em 0;\"><svg viewBox=\"0 0 320 240\" width=\"100%\" style=\"max-width:320px\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"三角形 ABC，D 為 AB 中點，E 在 AB 上，F 在 AC 上，EF 平行 BC\" font-family=\"sans-serif\" font-size=\"14\"><polygon points=\"150,25 40,215 290,215\" fill=\"#cfe2ff\" fill-opacity=\"0.35\" stroke=\"#1f3d7a\" stroke-width=\"2\"/><line x1=\"73\" y1=\"158\" x2=\"248\" y2=\"158\" stroke=\"#1f3d7a\" stroke-width=\"2\"/><line x1=\"95\" y1=\"120\" x2=\"248\" y2=\"158\" stroke=\"#888\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><line x1=\"73\" y1=\"158\" x2=\"290\" y2=\"215\" stroke=\"#888\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><circle cx=\"150\" cy=\"25\" r=\"3\" fill=\"#1f3d7a\"/><circle cx=\"40\" cy=\"215\" r=\"3\" fill=\"#1f3d7a\"/><circle cx=\"290\" cy=\"215\" r=\"3\" fill=\"#1f3d7a\"/><circle cx=\"95\" cy=\"120\" r=\"3\" fill=\"#1f3d7a\"/><circle cx=\"73\" cy=\"158\" r=\"3\" fill=\"#1f3d7a\"/><circle cx=\"248\" cy=\"158\" r=\"3\" fill=\"#1f3d7a\"/><text x=\"144\" y=\"17\" font-style=\"italic\" fill=\"#333\">A</text><text x=\"26\" y=\"230\" font-style=\"italic\" fill=\"#333\">B</text><text x=\"294\" y=\"230\" font-style=\"italic\" fill=\"#333\">C</text><text x=\"80\" y=\"118\" font-style=\"italic\" fill=\"#333\">D</text><text x=\"58\" y=\"160\" font-style=\"italic\" fill=\"#333\">E</text><text x=\"254\" y=\"156\" font-style=\"italic\" fill=\"#333\">F</text></svg></div><p>A. $\\overline{DE} > \\overline{EB}$，$\\overline{DF}$ 與 $\\overline{EC}$ 平行</p><p>B. $\\overline{DE} > \\overline{EB}$，$\\overline{DF}$ 與 $\\overline{EC}$ 不平行</p><p>C. $\\overline{DE} < \\overline{EB}$，$\\overline{DF}$ 與 $\\overline{EC}$ 平行</p><p>D. $\\overline{DE} < \\overline{EB}$，$\\overline{DF}$ 與 $\\overline{EC}$ 不平行</p>",
           "answer": "D",
-          "explanation": ""
+          "explanation": "<p>$\\overline{EF} \\parallel \\overline{BC}$，所以 $\\overline{AE} : \\overline{EB} = \\overline{AF} : \\overline{FC} = 7 : 3$。<br>設 $\\overline{AB} = 10k$，則 $\\overline{AE} = 7k$、$\\overline{EB} = 3k$、$\\overline{AD} = 5k$，$\\overline{DE} = 2k$，故 $\\overline{DE} &lt; \\overline{EB}$。<br>若 $\\overline{DF} \\parallel \\overline{EC}$，則需 $\\overline{AD} : \\overline{AE} = \\overline{AF} : \\overline{AC}$，但 $5 : 7 \\neq 7 : 10$，所以不平行。答案（D）。</p>"
         },
         {
           "id": "exam_114_q17",
@@ -148,7 +148,7 @@
           "type": "single_choice",
           "content": "<p>已知 $a$、$b$、$c$ 皆為正整數，且 $a$、$b$ 兩數的最大公因數與最小公倍數分別為 $11$ 與 $88$。關於 $a$、$b$、$c$ 三數的最大公因數與最小公倍數，甲、乙兩人分別提出看法如下：</p><p>甲：$a$、$b$、$c$ 三數的最大公因數可能比 $11$ 大</p><p>乙：$a$、$b$、$c$ 三數的最小公倍數可能比 $88$ 小</p><p>對於甲、乙兩人的看法，下列判斷何者正確？</p><p>A. 甲、乙皆正確</p><p>B. 甲、乙皆錯誤</p><p>C. 甲正確，乙錯誤</p><p>D. 甲錯誤，乙正確</p>",
           "answer": "B",
-          "explanation": ""
+          "explanation": "<p>甲：三數的公因數也必須是 $a$、$b$ 的公因數，而 $a$、$b$ 的公因數最大是 $11$，所以三數的最大公因數不可能比 $11$ 大，甲錯誤。<br>乙：三數的公倍數也必須是 $a$、$b$ 的公倍數，而 $a$、$b$ 的公倍數最小是 $88$，所以三數的最小公倍數不可能比 $88$ 小，乙錯誤。答案（B）。</p>"
         },
         {
           "id": "exam_114_q19",
@@ -172,23 +172,23 @@
           "type": "single_choice",
           "content": "<p>坐標平面上有二次函數 $y = -(x + 7)^2 + 12$ 的圖形，今將此圖形向右平移 $10$ 單位，平移過程中此圖形與 $y$ 軸的交點也會跟著變化。假設此圖形與 $y$ 軸的交點為 $P$，判斷在平移過程中，$P$ 點位置的變化情形為下列何者？</p><p>A. 持續向下</p><p>B. 持續向上</p><p>C. 先向下再向上</p><p>D. 先向上再向下</p>",
           "answer": "D",
-          "explanation": ""
+          "explanation": "<p>向右平移 $t$ 單位後為 $y = -(x + 7 - t)^2 + 12$，與 $y$ 軸交點的 $y$ 坐標為 $-(7 - t)^2 + 12$。<br>$t$ 從 $0$ 增加到 $7$ 時，$(7-t)^2$ 變小，交點向上；$t$ 從 $7$ 增加到 $10$ 時，$(7-t)^2$ 變大，交點向下。答案（D）。</p>"
         },
         {
           "id": "exam_114_q22",
           "number": 22,
           "type": "single_choice",
-          "content": "<p>如圖（十五），$\\triangle ADG$ 的頂點 $G$ 為 $\\triangle ABC$ 的重心，$\\overline{DG}$ 與 $\\overline{AB}$ 相交於 $E$ 點。若 $\\overline{DE} : \\overline{EG} = 3 : 2$，$\\overline{AE} : \\overline{EB} = 3 : 4$，則 $\\triangle ADG$ 面積為 $\\triangle ABC$ 面積的多少倍？</p><div style=\"display:flex;justify-content:center;margin:1em 0;\"><div style=\"padding:1em 2em;border:2px dashed #94a3b8;border-radius:0.75em;background:#f8fafc;color:#64748b;font-size:0.9em;\">［附圖（十五）：$\\triangle ADG$ 與 $\\triangle ABC$，$G$ 為 $\\triangle ABC$ 重心——圖示待補］</div></div><p>A. $\\dfrac{5}{12}$</p><p>B. $\\dfrac{5}{14}$</p><p>C. $\\dfrac{5}{15}$</p><p>D. $\\dfrac{5}{21}$</p>",
+          "content": "<p>如圖（十五），$\\triangle ADG$ 的頂點 $G$ 為 $\\triangle ABC$ 的重心，$\\overline{DG}$ 與 $\\overline{AB}$ 相交於 $E$ 點。若 $\\overline{DE} : \\overline{EG} = 3 : 2$，$\\overline{AE} : \\overline{EB} = 3 : 4$，則 $\\triangle ADG$ 面積為 $\\triangle ABC$ 面積的多少倍？</p><div style=\"display:flex;justify-content:center;margin:1em 0;\"><svg viewBox=\"0 0 300 300\" width=\"100%\" style=\"max-width:300px\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"三角形 ABC 與其重心 G，三角形 ADG 的邊 DG 交 AB 於 E\" font-family=\"sans-serif\" font-size=\"14\"><polygon points=\"40,200 137.5,275 125,150\" fill=\"#ffe5cc\" stroke=\"#b45309\" stroke-width=\"1.6\"/><polygon points=\"40,200 250,200 85,50\" fill=\"none\" stroke=\"#1f3d7a\" stroke-width=\"2\"/><line x1=\"40\" y1=\"200\" x2=\"167.5\" y2=\"125\" stroke=\"#888\" stroke-dasharray=\"4 3\"/><circle cx=\"40\" cy=\"200\" r=\"3\" fill=\"#1f3d7a\"/><circle cx=\"250\" cy=\"200\" r=\"3\" fill=\"#1f3d7a\"/><circle cx=\"85\" cy=\"50\" r=\"3\" fill=\"#1f3d7a\"/><circle cx=\"137.5\" cy=\"275\" r=\"3\" fill=\"#1f3d7a\"/><circle cx=\"130\" cy=\"200\" r=\"3\" fill=\"#1f3d7a\"/><circle cx=\"125\" cy=\"150\" r=\"3\" fill=\"#1f3d7a\"/><text x=\"24\" y=\"204\" font-style=\"italic\" fill=\"#333\">A</text><text x=\"256\" y=\"204\" font-style=\"italic\" fill=\"#333\">B</text><text x=\"81\" y=\"42\" font-style=\"italic\" fill=\"#333\">C</text><text x=\"143.5\" y=\"281\" font-style=\"italic\" fill=\"#333\">D</text><text x=\"135\" y=\"194\" font-style=\"italic\" fill=\"#333\">E</text><text x=\"131\" y=\"144\" font-style=\"italic\" fill=\"#333\">G</text></svg></div><p>A. $\\dfrac{5}{12}$</p><p>B. $\\dfrac{5}{14}$</p><p>C. $\\dfrac{5}{15}$</p><p>D. $\\dfrac{5}{21}$</p>",
           "answer": "B",
-          "explanation": ""
+          "explanation": "<p>$G$ 為重心，$\\triangle ABG = \\dfrac{1}{3}\\triangle ABC$。<br>$\\triangle AEG = \\dfrac{\\overline{AE}}{\\overline{AB}} \\times \\triangle ABG = \\dfrac{3}{7} \\times \\dfrac{1}{3}\\triangle ABC = \\dfrac{1}{7}\\triangle ABC$。<br>$\\triangle ADE : \\triangle AEG = \\overline{DE} : \\overline{EG} = 3 : 2$，$\\triangle ADE = \\dfrac{3}{14}\\triangle ABC$。<br>$\\triangle ADG = \\dfrac{1}{7} + \\dfrac{3}{14} = \\dfrac{5}{14}$ 倍。答案（B）。</p>"
         },
         {
           "id": "exam_114_q23",
           "number": 23,
           "type": "single_choice",
-          "content": "<p>如圖（十六），$\\triangle ABC$ 的三個頂點都在一圓上，固定 $A$ 點將 $\\triangle ABC$ 依順時針方向旋轉，旋轉後的三角形為 $\\triangle AB'C'$，且 $B'$ 會落在同一圓上，其中 $\\overline{AB}$ 與 $\\overline{AC'}$ 的夾角為 $x°$。若 $\\overparen{BC} = 54°$，$\\overparen{CA} = 62°$，則 $x$ 值為何？</p><div style=\"display:flex;justify-content:center;margin:1em 0;\"><div style=\"padding:1em 2em;border:2px dashed #94a3b8;border-radius:0.75em;background:#f8fafc;color:#64748b;font-size:0.9em;\">［附圖（十六）：圓上 $\\triangle ABC$ 與旋轉後的 $\\triangle AB'C'$——圖示待補］</div></div><p>A. $27$</p><p>B. $31$</p><p>C. $32$</p><p>D. $37$</p>",
+          "content": "<p>如圖（十六），$\\triangle ABC$ 的三個頂點都在一圓上，固定 $A$ 點將 $\\triangle ABC$ 依順時針方向旋轉，旋轉後的三角形為 $\\triangle AB'C'$，且 $B'$ 會落在同一圓上，其中 $\\overline{AB}$ 與 $\\overline{AC'}$ 的夾角為 $x°$。若 $\\overset{\\frown}{BC} = 54°$，$\\overset{\\frown}{CA} = 62°$，則 $x$ 值為何？</p><div style=\"display:flex;justify-content:center;margin:1em 0;\"><svg viewBox=\"0 0 320 270\" width=\"100%\" style=\"max-width:320px\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"圓上三角形 ABC 繞 A 順時針旋轉成三角形 AB′C′\" font-family=\"sans-serif\" font-size=\"14\"><circle cx=\"160\" cy=\"150\" r=\"100\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"160,50 249.9,193.8 248.3,103.1\" fill=\"#cfe2ff\" fill-opacity=\"0.5\" stroke=\"#1f3d7a\" stroke-width=\"2\"/><polygon points=\"160,50 70.1,193.8 151,152.6\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"1.8\" stroke-dasharray=\"6 3\"/><circle cx=\"160\" cy=\"50\" r=\"3\" fill=\"#1f3d7a\"/><circle cx=\"249.9\" cy=\"193.8\" r=\"3\" fill=\"#1f3d7a\"/><circle cx=\"248.3\" cy=\"103.1\" r=\"3\" fill=\"#1f3d7a\"/><circle cx=\"70.1\" cy=\"193.8\" r=\"3\" fill=\"#1f3d7a\"/><circle cx=\"151\" cy=\"152.6\" r=\"3\" fill=\"#1f3d7a\"/><path d=\"M 178.02 78.9 A 34 34 0 0 1 157.0 83.9\" fill=\"none\" stroke=\"#b91c1c\" stroke-width=\"1.4\"/><text x=\"155\" y=\"42\" font-style=\"italic\" fill=\"#333\">A</text><text x=\"255.9\" y=\"203.8\" font-style=\"italic\" fill=\"#333\">B</text><text x=\"254.3\" y=\"101.1\" font-style=\"italic\" fill=\"#333\">C</text><text x=\"48.1\" y=\"203.8\" font-style=\"italic\" fill=\"#333\">B′</text><text x=\"156\" y=\"168.6\" font-style=\"italic\" fill=\"#333\">C′</text><text x=\"164\" y=\"102\" font-style=\"italic\" fill=\"#b91c1c\">x°</text></svg></div><p>A. $27$</p><p>B. $31$</p><p>C. $32$</p><p>D. $37$</p>",
           "answer": "D",
-          "explanation": ""
+          "explanation": "<p>$\\angle BAC = \\dfrac{54°}{2} = 27°$。<br>弧 $AB$（含 $C$）$= 54° + 62° = 116°$。旋轉後 $\\overline{AB'} = \\overline{AB}$，等弦對等弧，弧 $AB'$ 也是 $116°$，剩下的弧 $BB' = 360° - 116° \\times 2 = 128°$，所以旋轉角 $\\angle BAB' = 64°$。<br>$\\angle CAC' = 64°$，$x = 64 - 27 = 37$。答案（D）。</p>"
         },
         {
           "id": "exam_114_q24",
@@ -196,7 +196,7 @@
           "type": "single_choice",
           "content": "<p><em>請閱讀下列選文後，回答第 24、25 題</em></p><p>小桃買了一輛變速自行車，在騎乘時可以切換不同的前齒輪齒數與後齒輪齒數的組合來適應各種坡度。已知這輛自行車的前齒輪有 $3$ 種齒數，後齒輪有 $6$ 種齒數，如表（一）所示，前齒輪齒數與後齒輪齒數的組合有 $3 \\times 6 = 18$ 種，因此這輛自行車稱為 $18$ 段變速自行車。已知，齒輪比 $= \\dfrac{\\text{前齒輪齒數}}{\\text{後齒輪齒數}}$，它代表前齒輪轉動一圈會帶動後齒輪轉動多少圈，齒輪比越大，自行車踩起來越費力。</p><div style=\"display:flex;justify-content:center;margin:1em 0;\"><div style=\"padding:1em 2em;border:2px dashed #94a3b8;border-radius:0.75em;background:#f8fafc;color:#64748b;font-size:0.9em;\">［表（一）：前齒輪 3 種齒數、後齒輪 6 種齒數對應表——表格待補］</div></div><p>小桃騎乘該自行車時，原本使用的前齒輪為 $33$ 齒，後齒輪為 $21$ 齒。根據上文，他從原本的前後齒輪組合切換成下列四種組合中的哪一種後，踩起來最費力？</p><p>A. 前齒輪不變，後齒輪切換為 $18$ 齒</p><p>B. 前齒輪不變，後齒輪切換為 $24$ 齒</p><p>C. 前齒輪切換為 $22$ 齒，後齒輪不變</p><p>D. 前齒輪切換為 $44$ 齒，後齒輪不變</p>",
           "answer": "D",
-          "explanation": ""
+          "explanation": "<p>齒輪比越大越費力：<br>A：$\\dfrac{33}{18} \\approx 1.83$；B：$\\dfrac{33}{24} = 1.375$；C：$\\dfrac{22}{21} \\approx 1.05$；D：$\\dfrac{44}{21} \\approx 2.10$。<br>D 最大。答案（D）。</p>"
         },
         {
           "id": "exam_114_q25",
@@ -225,8 +225,8 @@
           "number": 27,
           "type": "fill_in",
           "content": "<p>商店中販賣一款包含 $A$、$B$ 兩種圖案的藝術紙片組合包，形狀分別為 $16$ 公分 $\\times$ $5$ 公分、$18$ 公分 $\\times$ $5$ 公分的長方形，如圖（十七）所示。小燦打算在不裁切紙片的情況下，將這兩種藝術紙片以緊密相鄰的方式貼成圖（十八）的長方形，其中奇數層為 $A$ 圖案，偶數層為 $B$ 圖案，且最後一層為 $A$ 圖案，而相同圖案的藝術紙片皆為相同的方向。</p><div style=\"display:flex;justify-content:center;margin:1em 0;\"><div style=\"padding:1em 2em;border:2px dashed #94a3b8;border-radius:0.75em;background:#f8fafc;color:#64748b;font-size:0.9em;\">［附圖（十七）（十八）：$A$、$B$ 兩種藝術紙片與貼成的長方形示意——圖示待補］</div></div><p>請根據上述資訊回答下列問題，完整寫出你的解題過程並詳細解釋：</p><p>(1) 以上述方式貼成的長方形，第一層最少有幾個 $A$ 圖案？</p><p>(2) 已知每個組合包中 $A$、$B$ 兩種圖案的藝術紙片數量比為 $4 : 3$，若小燦想購買一些組合包，貼成圖（十八）的長方形，其中第一層的 $A$ 圖案數量與 (1) 求出之值相同，判斷他是否可能恰好把購買的藝術紙片用完？請說明理由。</p>",
-          "answer": "（請對照解析自行判斷）",
-          "explanation": ""
+          "answer": "(1) 9 個；(2) 不可能",
+          "explanation": "<p>(1) 每一層的長度相同，$A$ 層長度是 $16$ 的倍數、$B$ 層長度是 $18$ 的倍數，所以長方形的寬是 $16$ 與 $18$ 的公倍數，最小為 $[16, 18] = 144$ 公分。第一層最少有 $144 \\div 16 = $ <strong>$9$ 個</strong> $A$ 圖案。</p><p>(2) 每層 $A$ 有 $9$ 個、每層 $B$ 有 $144 \\div 18 = 8$ 個。設共有 $k$ 層 $B$，則有 $k + 1$ 層 $A$，共用 $A$ 圖案 $9(k+1)$ 張、$B$ 圖案 $8k$ 張。<br>要恰好用完，需 $9(k+1) : 8k = 4 : 3$，即 $27(k+1) = 32k$，$k = \\dfrac{27}{5}$，不是整數。<br>所以<strong>不可能</strong>恰好把購買的藝術紙片用完。</p>"
         }
       ]
     }
