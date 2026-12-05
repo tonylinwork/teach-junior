@@ -90,7 +90,7 @@
           "type": "single_choice",
           "content": "<p>△ABC ≅ △PQR，已知 ∠A = 50°、∠Q = 70°，求∠C = ？</p><p>A. 50°</p><p>B. 60°</p><p>C. 70°</p><p>D. 80°</p>",
           "answer": "B",
-          "explanation": "<p>△ABC ≅ △PQR 表示 A↔P、B↔Q、C↔R，故 ∠B = ∠Q = 70°。<br>∠C = 180° − ∠A − ∠B = 180° − 50° − 70° = <strong>60°</strong>（C）。</p>"
+          "explanation": "<p>△ABC ≅ △PQR 表示 A↔P、B↔Q、C↔R，故 ∠B = ∠Q = 70°。<br>∠C = 180° − ∠A − ∠B = 180° − 50° − 70° = <strong>60°</strong>（B）。</p>"
         },
         {
           "id": "g2b_ch3_3_q11",
@@ -150,17 +150,17 @@
           "id": "g2b_ch3_3_q17",
           "number": 17,
           "type": "multi_choice",
-          "content": "<p>在 △ABC 與 △DEF 中，下列哪些條件組合可以判定兩三角形全等？（多選）</p><p>A. AB = DE、BC = EF、∠B = ∠E</p><p>B. ∠A = ∠D、∠B = ∠E、BC = EF</p><p>C. AB = DE、∠A = ∠D、BC = EF</p><p>D. ∠A = ∠D、AB = DE、∠B = ∠E</p><p>E. AB = DE、BC = EF、∠A = ∠D</p>",
+          "content": "<p>在 △ABC 與 △DEF 中，下列哪些條件組合可以判定兩三角形全等？（多選）</p><p>A. AB = DE、BC = EF、∠B = ∠E</p><p>B. ∠A = ∠D、∠B = ∠E、BC = EF</p><p>C. AB = DE、∠A = ∠D、BC = EF</p><p>D. ∠A = ∠D、AB = DE、∠B = ∠E</p><p>E. AB = DE、AC = DF、∠C = ∠F</p>",
           "answer": "ABD",
-          "explanation": "<p><strong>A ○</strong>：AB = DE（邊）、∠B = ∠E（夾角）、BC = EF（邊），符合 <strong>SAS</strong>。</p><p><strong>B ○</strong>：∠A = ∠D、∠B = ∠E（兩角），BC = EF（BC 是 ∠A 的對邊），符合 <strong>AAS</strong>。</p><p><strong>C ╳</strong>：AB = DE、BC = EF（兩邊），∠A = ∠D（非夾角，夾角應是 ∠B），屬於 SSA，<strong>無法判全等</strong>。</p><p><strong>D ○</strong>：∠A = ∠D（角）、AB = DE（夾邊）、∠B = ∠E（角），符合 <strong>ASA</strong>。</p><p><strong>E ╳</strong>：AB = DE、BC = EF（兩邊），∠A = ∠D（∠A 不是 AB 與 BC 的夾角，夾角是 ∠B），屬於 SSA，<strong>無法判全等</strong>。</p>"
+          "explanation": "<p><strong>A ○</strong>：AB = DE（邊）、∠B = ∠E（夾角）、BC = EF（邊），符合 <strong>SAS</strong>。</p><p><strong>B ○</strong>：∠A = ∠D、∠B = ∠E（兩角），BC = EF（BC 是 ∠A 的對邊），符合 <strong>AAS</strong>。</p><p><strong>C ╳</strong>：AB = DE、BC = EF（兩邊），∠A = ∠D（非夾角，夾角應是 ∠B），屬於 SSA，<strong>無法判全等</strong>。</p><p><strong>D ○</strong>：∠A = ∠D（角）、AB = DE（夾邊）、∠B = ∠E（角），符合 <strong>ASA</strong>。</p><p><strong>E ╳</strong>：AB = DE、AC = DF（兩邊），∠C = ∠F（非夾角，AB 與 AC 的夾角是 ∠A），屬於 SSA，<strong>無法判全等</strong>。</p>"
         },
         {
           "id": "g2b_ch3_3_q18",
           "number": 18,
           "type": "multi_choice",
-          "content": "<p>△ABC ≅ △PQR，已知 AB = 6、BC = 8、∠B = 90°、∠A = 37°，下列敘述何者正確？（多選）</p><p>A. PQ = 6</p><p>B. QR = 8</p><p>C. PR = 10</p><p>D. ∠Q = 90°</p><p>E. ∠P = 53°</p>",
+          "content": "<p>△ABC ≅ △PQR，已知 AB = 6、BC = 8、∠B = 90°，下列敘述何者正確？（多選）</p><p>A. PQ = 6</p><p>B. QR = 8</p><p>C. PR = 10</p><p>D. ∠Q = 90°</p><p>E. ∠P = ∠R</p>",
           "answer": "ABCD",
-          "explanation": "<p>對應關係 A↔P、B↔Q、C↔R。∠C = 180° − 90° − 37° = 53°。</p><p><strong>A ○</strong>：PQ = AB = 6。</p><p><strong>B ○</strong>：QR = BC = 8。</p><p><strong>C ○</strong>：PR = AC = √(6² + 8²) = √100 = <strong>10</strong>（畢氏定理）。</p><p><strong>D ○</strong>：∠Q = ∠B = 90°。</p><p><strong>E ╳</strong>：∠P = ∠A = 37°（不是 53°，53° 是 ∠C = ∠R）。</p>"
+          "explanation": "<p>對應關係 A↔P、B↔Q、C↔R。</p><p><strong>A ○</strong>：PQ = AB = 6。</p><p><strong>B ○</strong>：QR = BC = 8。</p><p><strong>C ○</strong>：PR = AC = √(6² + 8²) = √100 = <strong>10</strong>（畢氏定理）。</p><p><strong>D ○</strong>：∠Q = ∠B = 90°。</p><p><strong>E ╳</strong>：∠P = ∠A、∠R = ∠C。若 ∠A = ∠C，則 △ABC 是等腰三角形、AB = BC，但 6 ≠ 8，所以 ∠P ≠ ∠R。</p>"
         },
         {
           "id": "g2b_ch3_3_q19",
