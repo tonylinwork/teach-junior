@@ -1,6 +1,6 @@
 {
   "title": "國一上 1-3 整數的四則",
-  "summary": "<ul><li><strong>乘除正負號</strong>：數負號個數，偶數個→結果為正，奇數個→結果為負；再算數字部分（絕對值相乘除）。</li><li><strong>四則運算優先順序</strong>：次方（指數）最優先 → 絕對值 → 括號（由內而外）→ 乘除 → 加減。同層級由左至右計算。</li><li><strong>分配律</strong>：$(a+b) \\times c = ac + bc$（✓）；$(a-b) \\times c = ac - bc$（✓）；$(a+b) \\div c = a \\div c + b \\div c$（✓，分子可分配）；$c \\div (a+b) \\neq c \\div a + c \\div b$（✗，分母不可分配）。</li><li><strong>巧算配對</strong>：$4 \\times 25 = 100$；$8 \\times 25 = 200$；$8 \\times 125 = 1000$；$16 \\times 25 = 400$；善用交換律與結合律先配出整百整千。</li><li><strong>同號異號判斷</strong>：$a \\times b > 0$ 或 $a \\div b > 0$ → a 與 b 同號；$a \\times b < 0$ 或 $a \\div b < 0$ → a 與 b 異號（一正一負）。</li></ul>",
+  "summary": "<ul><li><strong>乘除正負號</strong>：數負號個數，偶數個→結果為正，奇數個→結果為負；再算數字部分（絕對值相乘除）。</li><li><strong>四則運算優先順序</strong>：括號（含絕對值，由內而外）最優先 → 次方（指數）→ 乘除 → 加減。同層級由左至右計算。</li><li><strong>分配律</strong>：$(a+b) \\times c = ac + bc$（✓）；$(a-b) \\times c = ac - bc$（✓）；$(a+b) \\div c = a \\div c + b \\div c$（✓，分子可分配）；$c \\div (a+b) \\neq c \\div a + c \\div b$（✗，分母不可分配）。</li><li><strong>巧算配對</strong>：$4 \\times 25 = 100$；$8 \\times 25 = 200$；$8 \\times 125 = 1000$；$16 \\times 25 = 400$；善用交換律與結合律先配出整百整千。</li><li><strong>同號異號判斷</strong>：$a \\times b > 0$ 或 $a \\div b > 0$ → a 與 b 同號；$a \\times b < 0$ 或 $a \\div b < 0$ → a 與 b 異號（一正一負）。</li></ul>",
   "sections": [
     {
       "type": "true_false",
@@ -20,7 +20,7 @@
           "type": "true_false",
           "content": "<p>四則運算中，乘除必須在加減之前計算。</p>",
           "answer": "○",
-          "explanation": "<p>正確。四則運算優先順序：次方 → 絕對值 → 括號 → <strong>乘除</strong> → <strong>加減</strong>。乘除的優先順序高於加減。</p>"
+          "explanation": "<p>正確。四則運算優先順序：括號（含絕對值）→ 次方 → <strong>乘除</strong> → <strong>加減</strong>。乘除的優先順序高於加減。</p>"
         },
         {
           "id": "g1a_ch1_3_q3",
@@ -65,8 +65,8 @@
           "number": 7,
           "type": "single_choice",
           "content": "<p>四則運算中，下列何者運算優先順序最高（最先計算）？</p><p>A. 加法</p><p>B. 乘法</p><p>C. 括號</p><p>D. 次方（指數）</p>",
-          "answer": "D",
-          "explanation": "<p>四則運算優先順序：<strong>次方（指數）</strong> → 絕對值 → 括號（由內而外）→ 乘除 → 加減。次方的優先順序最高。答案（D）。</p>"
+          "answer": "C",
+          "explanation": "<p>四則運算優先順序：<strong>括號</strong>（含絕對值，由內而外）→ 次方（指數）→ 乘除 → 加減。括號的優先順序最高，例如 $(2+3)^2$ 要先算 $2+3=5$，再平方得 $25$。答案（C）。</p>"
         },
         {
           "id": "g1a_ch1_3_q8",
@@ -142,9 +142,9 @@
           "id": "g1a_ch1_3_q16",
           "number": 16,
           "type": "multi_choice",
-          "content": "<p>關於四則運算優先順序，哪些敘述<strong>正確</strong>？（多選）</p><p>A. 括號先算，由內而外</p><p>B. 乘除優先於加減</p><p>C. 次方（指數）的優先順序最高</p><p>D. 加減可以和乘除同時計算（順序不影響結果）</p><p>E. 絕對值運算優先於括號</p>",
+          "content": "<p>關於四則運算優先順序，哪些敘述<strong>正確</strong>？（多選）</p><p>A. 括號先算，由內而外</p><p>B. 乘除優先於加減</p><p>C. 次方（指數）要在乘除之前計算</p><p>D. 加減可以和乘除同時計算（順序不影響結果）</p><p>E. 次方（指數）的優先順序高於括號</p>",
           "answer": "ABC",
-          "explanation": "<p>A. ✓ 括號先算，多層括號由最內層開始。<br>B. ✓ 乘除優先於加減，這是四則運算的基本規則。<br>C. ✓ 次方是所有四則運算中優先順序最高的。<br>D. ✗ 加減不能與乘除同時計算；乘除必須先，忽視此規則會得到錯誤結果。<br>E. ✗ 絕對值的優先順序在括號之後（絕對值符號本身類似括號，但括號由外到內的計算中，內層括號最先）。<br>答案（ABC）。</p>"
+          "explanation": "<p>A. ✓ 括號先算，多層括號由最內層開始。<br>B. ✓ 乘除優先於加減，這是四則運算的基本規則。<br>C. ✓ 順序為括號 → 次方 → 乘除 → 加減，次方在乘除之前，例如 $2 \\times 3^2 = 2 \\times 9 = 18$。<br>D. ✗ 加減不能與乘除同時計算；乘除必須先，忽視此規則會得到錯誤結果。<br>E. ✗ 括號才是最優先，例如 $(2+3)^2$ 要先算括號得 $5^2 = 25$，不是 $2^2+3^2$。<br>答案（ABC）。</p>"
         },
         {
           "id": "g1a_ch1_3_q17",
