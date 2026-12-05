@@ -88,7 +88,7 @@
           "id": "g1b_ch3_1_q10",
           "number": 10,
           "type": "single_choice",
-          "content": "<p>三角形 $ABC$ 底 6、高 9，三角形 $DEF$ 底 8、高 9，兩三角形面積的比值（$\\frac{ABC}{DEF}$）為何？</p><p>A. $\\frac{4}{3}$</p><p>B. $\\frac{3}{4}$</p><p>C. $\\frac{6}{8}$</p><p>D. $\\frac{9}{9}$</p>",
+          "content": "<p>三角形 $ABC$ 底 6、高 9，三角形 $DEF$ 底 8、高 9，兩三角形面積的比值（$\\frac{ABC}{DEF}$）為何？</p><p>A. $\\frac{4}{3}$</p><p>B. $\\frac{3}{4}$</p><p>C. $\\frac{2}{3}$</p><p>D. $\\frac{9}{9}$</p>",
           "answer": "B",
           "explanation": "<p>面積 $ABC = \\frac{1}{2} \\times 6 \\times 9$，面積 $DEF = \\frac{1}{2} \\times 8 \\times 9$。比值 $= \\frac{\\frac{1}{2} \\times 6 \\times 9}{\\frac{1}{2} \\times 8 \\times 9} = \\frac{6}{8} = \\frac{3}{4}$。</p>"
         },
@@ -134,41 +134,41 @@
           "id": "g1b_ch3_1_q15",
           "number": 15,
           "type": "multi_choice",
-          "content": "<p>關於「比」的性質，下列哪些敘述<strong>正確</strong>？（多選）</p><p>A. 前項可以等於 0，後項不能等於 0</p><p>B. 比 $a:b$ 的比值等於 $\\frac{b}{a}$</p><p>C. 最簡整數比要求前後項都是整數且最大公因數為 1</p><p>D. 拿兩個量來比時，單位必須相同</p>",
+          "content": "<p>關於「比」的性質，下列哪些敘述<strong>正確</strong>？（多選）</p><p>A. 前項可以等於 0，後項不能等於 0</p><p>B. 比 $a:b$ 的比值等於 $\\frac{b}{a}$</p><p>C. 最簡整數比要求前後項都是整數且最大公因數為 1</p><p>D. 拿兩個量來比時，單位必須相同</p><p>E. 比的前項、後項同加一個數，比值不變</p>",
           "answer": "ACD",
-          "explanation": "<p><strong>A ○</strong>：前項可為 0，後項不能為 0，正確。<br><strong>B ╳</strong>：比值是 $\\frac{a}{b}$（前項除以後項），不是 $\\frac{b}{a}$，錯誤。<br><strong>C ○</strong>：最簡整數比要求整數且互質，正確。<br><strong>D ○</strong>：比的兩個量單位要相同，正確。</p>"
+          "explanation": "<p><strong>A ○</strong>：前項可為 0，後項不能為 0，正確。<br><strong>B ╳</strong>：比值是 $\\frac{a}{b}$（前項除以後項），不是 $\\frac{b}{a}$，錯誤。<br><strong>C ○</strong>：最簡整數比要求整數且互質，正確。<br><strong>D ○</strong>：比的兩個量單位要相同，正確。<br><strong>E ╳</strong>：前後項只能同乘或同除一個非零的數；同加會改變比值（例如 $1:2$ 同加 1 變 $2:3$），錯誤。</p>"
         },
         {
           "id": "g1b_ch3_1_q16",
           "number": 16,
           "type": "multi_choice",
-          "content": "<p>兩個圓的半徑比為 $2:3$，下列哪些比也等於 $2:3$？（多選）</p><p>A. 直徑比</p><p>B. 周長比</p><p>C. 面積比</p><p>D. 半徑加 1 後的比</p>",
-          "answer": "AB",
-          "explanation": "<p>圓形的<strong>直徑比、周長比</strong>都與半徑比相同，皆為 $2:3$，A、B 正確。<br>面積比為半徑平方比 $= 4:9$，不是 $2:3$，C 錯誤。<br>加常數後比值會改變，不保持相同（例如 $3:4 \\neq 2:3$），D 錯誤。</p>"
+          "content": "<p>兩個圓的半徑比為 $2:3$，下列哪些比也等於 $2:3$？（多選）</p><p>A. 直徑比</p><p>B. 周長比</p><p>C. 面積比</p><p>D. 半徑加 1 後的比</p><p>E. 半徑都乘以 2 後的比</p>",
+          "answer": "ABE",
+          "explanation": "<p>圓形的<strong>直徑比、周長比</strong>都與半徑比相同，皆為 $2:3$，A、B 正確。<br>面積比為半徑平方比 $= 4:9$，不是 $2:3$，C 錯誤。<br>加常數後比值會改變，不保持相同（例如半徑 2、3 各加 1 得 $3:4 \\neq 2:3$），D 錯誤。<br>前後項同乘 2，比不變，仍為 $2:3$，E 正確。</p>"
         },
         {
           "id": "g1b_ch3_1_q17",
           "number": 17,
           "type": "multi_choice",
-          "content": "<p>解比例式 $(x - y) : (x + y) = 8:3$，下列哪些結論<strong>正確</strong>？（多選）</p><p>A. $x:y = 11 : (-5)$</p><p>B. $x$ 與 $y$ 異號</p><p>C. $x = 11$、$y = -5$</p><p>D. $x$ 比 $y$ 的比值為 $-\\frac{5}{11}$</p>",
-          "answer": "AB",
-          "explanation": "<p>利用內內外外：$3(x - y) = 8(x + y)$，$3x - 3y = 8x + 8y$，$-5x = 11y$，$x:y = 11 : (-5)$。<br><strong>A ○</strong>：正確。<br><strong>B ○</strong>：$x$ 與 $y$ 異號正確（一正一負）。<br><strong>C ╳</strong>：$x:y = 11:(-5)$ 不代表 $x = 11$、$y = -5$，只代表倍數關係，錯誤。<br><strong>D ╳</strong>：比值為 $\\frac{x}{y} = \\frac{11}{-5} = -\\frac{11}{5}$，不是 $-\\frac{5}{11}$，錯誤。</p>"
+          "content": "<p>解比例式 $(x - y) : (x + y) = 8:3$，下列哪些結論<strong>正確</strong>？（多選）</p><p>A. $x:y = 11 : (-5)$</p><p>B. $x$ 與 $y$ 異號</p><p>C. $x = 11$、$y = -5$</p><p>D. $x$ 比 $y$ 的比值為 $-\\frac{5}{11}$</p><p>E. 若 $y = -5$，則 $x = 11$</p>",
+          "answer": "ABE",
+          "explanation": "<p>利用內內外外：$3(x - y) = 8(x + y)$，$3x - 3y = 8x + 8y$，$-5x = 11y$，$x:y = 11 : (-5)$。<br><strong>A ○</strong>：正確。<br><strong>B ○</strong>：$x$ 與 $y$ 異號正確（一正一負）。<br><strong>C ╳</strong>：$x:y = 11:(-5)$ 不代表 $x = 11$、$y = -5$，只代表倍數關係，錯誤。<br><strong>D ╳</strong>：比值為 $\\frac{x}{y} = \\frac{11}{-5} = -\\frac{11}{5}$，不是 $-\\frac{5}{11}$，錯誤。<br><strong>E ○</strong>：設 $x = 11k$、$y = -5k$，$y = -5$ 時 $k = 1$，$x = 11$，正確。</p>"
         },
         {
           "id": "g1b_ch3_1_q18",
           "number": 18,
           "type": "multi_choice",
-          "content": "<p>甲、乙兩杯糖水，甲有 400 克、濃度 $20\\%$；乙有 200 克、濃度 $5\\%$。關於以下操作，哪些描述<strong>正確</strong>？（多選）</p><p>A. 甲加水後，含糖量不變</p><p>B. 甲加糖後，分子（含糖量）和分母（總重量）都增加</p><p>C. 甲加水使濃度變 $10\\%$，需加水 400 克</p><p>D. 甲加水後濃度一定高於乙</p>",
-          "answer": "ABC",
-          "explanation": "<p><strong>A ○</strong>：加水只增加總重量，含糖量不變，正確。<br><strong>B ○</strong>：加糖則糖量與總重均增，正確。<br><strong>C ○</strong>：甲現有糖 $400 \\times 20\\% = 80$ 克，設加水 $x$ 克後濃度 $10\\%$：$\\frac{80}{400 + x} = \\frac{1}{10}$，$400 + x = 800$，$x = 400$，正確。<br><strong>D ╳</strong>：加水後濃度降低，最終可能低於乙（若加水夠多濃度可低於 $5\\%$），不一定正確。</p>"
+          "content": "<p>甲、乙兩杯糖水，甲有 400 克、濃度 $20\\%$；乙有 200 克、濃度 $5\\%$。關於以下操作，哪些描述<strong>正確</strong>？（多選）</p><p>A. 甲加水後，含糖量不變</p><p>B. 甲加糖後，分子（含糖量）和分母（總重量）都增加</p><p>C. 甲加水使濃度變 $10\\%$，需加水 400 克</p><p>D. 甲加水後濃度一定高於乙</p><p>E. 甲、乙兩杯直接混合，濃度為 $15\\%$</p>",
+          "answer": "ABCE",
+          "explanation": "<p><strong>A ○</strong>：加水只增加總重量，含糖量不變，正確。<br><strong>B ○</strong>：加糖則糖量與總重均增，正確。<br><strong>C ○</strong>：甲現有糖 $400 \\times 20\\% = 80$ 克，設加水 $x$ 克後濃度 $10\\%$：$\\frac{80}{400 + x} = \\frac{1}{10}$，$400 + x = 800$，$x = 400$，正確。<br><strong>D ╳</strong>：加水後濃度降低，最終可能低於乙（若加水夠多濃度可低於 $5\\%$），不一定正確。<br><strong>E ○</strong>：糖共 $80 + 200 \\times 5\\% = 90$ 克，糖水共 $600$ 克，濃度 $= \\frac{90}{600} \\times 100\\% = 15\\%$，正確。</p>"
         },
         {
           "id": "g1b_ch3_1_q19",
           "number": 19,
           "type": "multi_choice",
-          "content": "<p>關於「比例式假設 $k$ 解 $k$」的方法，下列哪些描述<strong>正確</strong>？（多選）</p><p>A. $x:y = 3:5$，可假設 $x = 3k$、$y = 5k$</p><p>B. $x:y = 3:5$ 代表 $x$ 一定是 3、$y$ 一定是 5</p><p>C. 解出 $k$ 後，需將 $k$ 值代回求得 $x$ 與 $y$ 的實際值</p><p>D. 若有兩組不同的比（如收入比與支出比），需假設兩個不同的倍數字母</p>",
-          "answer": "ACD",
-          "explanation": "<p><strong>A ○</strong>：假設 $x = 3k$、$y = 5k$ 是標準做法，正確。<br><strong>B ╳</strong>：$3:5$ 只代表倍數關係，不代表 $x = 3$、$y = 5$，錯誤。<br><strong>C ○</strong>：解出 $k$ 後代回才得到答案，正確。<br><strong>D ○</strong>：兩個獨立的比要用不同的字母（如 $k$、$r$）分開假設，否則會把不相干的量綁在一起，正確。</p>"
+          "content": "<p>關於「比例式假設 $k$ 解 $k$」的方法，下列哪些描述<strong>正確</strong>？（多選）</p><p>A. $x:y = 3:5$，可假設 $x = 3k$、$y = 5k$</p><p>B. $x:y = 3:5$ 代表 $x$ 一定是 3、$y$ 一定是 5</p><p>C. 解出 $k$ 後，需將 $k$ 值代回求得 $x$ 與 $y$ 的實際值</p><p>D. 若有兩組不同的比（如收入比與支出比），需假設兩個不同的倍數字母</p><p>E. 若 $x:y = 3:5$ 且 $x + y = 24$，則 $x = 9$</p>",
+          "answer": "ACDE",
+          "explanation": "<p><strong>A ○</strong>：假設 $x = 3k$、$y = 5k$ 是標準做法，正確。<br><strong>B ╳</strong>：$3:5$ 只代表倍數關係，不代表 $x = 3$、$y = 5$，錯誤。<br><strong>C ○</strong>：解出 $k$ 後代回才得到答案，正確。<br><strong>D ○</strong>：兩個獨立的比要用不同的字母（如 $k$、$r$）分開假設，否則會把不相干的量綁在一起，正確。<br><strong>E ○</strong>：設 $x = 3k$、$y = 5k$，$8k = 24$，$k = 3$，$x = 9$，正確。</p>"
         }
       ]
     }
